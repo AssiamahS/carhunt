@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T04:58:21Z",
+ "updated": "2026-12-18T11:02:03Z",
  "errors": [],
  "config": {
   "budget": 30000,
@@ -197,6 +197,7 @@
    "search": "2021-2023 Tesla Model 3",
    "juniper": null,
    "listed": "2026-10-30",
+   "deal": "EXCELLENT",
    "sources": [
     "kbb",
     "cars.com",
@@ -636,33 +637,47 @@
   },
   {
    "vin": "5YJ3E1EA9PF397127",
-   "source": "cargurus",
-   "url": "https://www.cargurus.com/details/467136502",
+   "source": "kbb",
+   "url": "https://www.kbb.com/cars-for-sale/vehicle/798915691",
    "year": 2023,
    "make": "Tesla",
    "model": "Model 3",
-   "trim": "RWD",
-   "drive": "REAR_WHEEL_DRIVE",
+   "trim": "Standard Range",
+   "drive": "RWD",
    "price": 19995,
    "miles": 85913,
    "color": "Midnight Silver Metallic",
    "dealer": "Automotive Avenues of Sewell",
    "where": "Sewell, NJ",
    "state": "NJ",
-   "distance": 79,
-   "accidents": null,
-   "owners": null,
-   "clean_title": null,
+   "distance": 84,
+   "accidents": 0,
+   "owners": 1,
+   "clean_title": true,
+   "kbb_fair": null,
+   "image": "https://images.autotrader.com/hn/c/b8becec3ddf54d2494d39fc7c4617296.jpg",
+   "search": "2021-2023 Tesla Model 3",
+   "juniper": null,
    "deal": "EXCELLENT",
    "deal_by": "CarGurus",
    "cg_value": 22920,
-   "image": "https://static.cargurus.com/images/forsale/2026/12/17/22/42/2023_tesla_model_3-pic-1282444777317860915-1024x768.jpeg",
-   "search": "2021-2023 Tesla Model 3",
-   "juniper": null,
    "sources": [
-    "cargurus"
+    "kbb",
+    "cargurus",
+    "cars.com"
    ],
-   "also": [],
+   "also": [
+    {
+     "source": "cargurus",
+     "url": "https://www.cargurus.com/details/467136502",
+     "price": 19995
+    },
+    {
+     "source": "cars.com",
+     "url": "https://www.cars.com/vehicledetail/e10ad4bc-6f25-4764-90cd-60948946dba8/",
+     "price": 20794
+    }
+   ],
    "first_seen": "2026-12-18",
    "last_seen": "2026-12-18",
    "price_history": [
@@ -814,7 +829,7 @@
    "accidents": 0,
    "owners": 1,
    "clean_title": false,
-   "deal": null,
+   "deal": "HIGH",
    "image": "https://listings-prod.tcimg.net/listings/48120/54/61/5YJ3E1EA5MF986154/001_2026120504.jpg",
    "search": "2021-2023 Tesla Model 3",
    "juniper": null,
@@ -823,8 +838,7 @@
    "sources": [
     "truecar",
     "kbb",
-    "cargurus",
-    "cars.com"
+    "cargurus"
    ],
    "also": [
     {
@@ -835,11 +849,6 @@
     {
      "source": "cargurus",
      "url": "https://www.cargurus.com/details/464871244",
-     "price": 20799
-    },
-    {
-     "source": "cars.com",
-     "url": "https://www.cars.com/vehicledetail/c03828fa-6ef9-42da-b023-e154f6a78abc/",
      "price": 20799
     }
    ],
@@ -970,6 +979,82 @@
    "flags": []
   },
   {
+   "vin": "5YJSA1E1XHF194479",
+   "source": "kbb",
+   "url": "https://www.kbb.com/cars-for-sale/vehicle/796382624",
+   "year": 2017,
+   "make": "Tesla",
+   "model": "Model S",
+   "trim": "60",
+   "drive": "RWD",
+   "price": 20995,
+   "miles": 68022,
+   "color": "Deep Blue Metallic",
+   "dealer": "Automotive Avenues of Sewell",
+   "where": "Sewell, NJ",
+   "state": "NJ",
+   "distance": 84,
+   "accidents": 0,
+   "owners": 2,
+   "clean_title": true,
+   "kbb_fair": 20881,
+   "image": "https://images.autotrader.com/hn/c/ec0eb37c54ec4fe29a48575f5375cdb2.jpg",
+   "search": "2017-2023 Tesla Model S",
+   "juniper": null,
+   "deal": "HIGH",
+   "deal_by": "CarGurus",
+   "cg_value": 19785,
+   "listed": "2026-11-17",
+   "sources": [
+    "kbb",
+    "cargurus",
+    "truecar",
+    "cars.com"
+   ],
+   "also": [
+    {
+     "source": "cargurus",
+     "url": "https://www.cargurus.com/details/464416166",
+     "price": 20995
+    },
+    {
+     "source": "truecar",
+     "url": "https://www.truecar.com/used-cars-for-sale/listing/5YJSA1E1XHF194479/",
+     "price": 21794
+    },
+    {
+     "source": "cars.com",
+     "url": "https://www.cars.com/vehicledetail/2e4a58e8-9498-4d3f-8be4-9370c26d358a/",
+     "price": 21794
+    }
+   ],
+   "first_seen": "2026-11-19",
+   "last_seen": "2026-12-18",
+   "price_history": [
+    [
+     "2026-11-19",
+     22794
+    ],
+    [
+     "2026-11-20",
+     21995
+    ],
+    [
+     "2026-12-09",
+     21495
+    ],
+    [
+     "2026-12-18",
+     20995
+    ]
+   ],
+   "price_change": -1799,
+   "gone": false,
+   "flags": [
+    "no-basic-warranty"
+   ]
+  },
+  {
    "vin": "5YJ3E1EA5MF089593",
    "source": "cars.com",
    "url": "https://www.cars.com/vehicledetail/13f18458-ed5f-4404-a0d2-703a60832228/",
@@ -1007,82 +1092,6 @@
    "gone": false,
    "flags": [
     "too-cheap",
-    "no-basic-warranty"
-   ]
-  },
-  {
-   "vin": "5YJSA1E1XHF194479",
-   "source": "kbb",
-   "url": "https://www.kbb.com/cars-for-sale/vehicle/796382624",
-   "year": 2017,
-   "make": "Tesla",
-   "model": "Model S",
-   "trim": "60",
-   "drive": "RWD",
-   "price": 20995,
-   "miles": 68022,
-   "color": "Deep Blue Metallic",
-   "dealer": "Automotive Avenues of Sewell",
-   "where": "Sewell, NJ",
-   "state": "NJ",
-   "distance": 84,
-   "accidents": 0,
-   "owners": 2,
-   "clean_title": true,
-   "kbb_fair": 20881,
-   "image": "https://images.autotrader.com/hn/c/ec0eb37c54ec4fe29a48575f5375cdb2.jpg",
-   "search": "2017-2023 Tesla Model S",
-   "juniper": null,
-   "deal": "HIGH",
-   "deal_by": "CarGurus",
-   "cg_value": 19785,
-   "listed": "2026-11-17",
-   "sources": [
-    "kbb",
-    "cargurus",
-    "cars.com",
-    "truecar"
-   ],
-   "also": [
-    {
-     "source": "cargurus",
-     "url": "https://www.cargurus.com/details/464416166",
-     "price": 20995
-    },
-    {
-     "source": "cars.com",
-     "url": "https://www.cars.com/vehicledetail/2e4a58e8-9498-4d3f-8be4-9370c26d358a/",
-     "price": 21794
-    },
-    {
-     "source": "truecar",
-     "url": "https://www.truecar.com/used-cars-for-sale/listing/5YJSA1E1XHF194479/",
-     "price": 22294
-    }
-   ],
-   "first_seen": "2026-11-19",
-   "last_seen": "2026-12-18",
-   "price_history": [
-    [
-     "2026-11-19",
-     22794
-    ],
-    [
-     "2026-11-20",
-     21995
-    ],
-    [
-     "2026-12-09",
-     21495
-    ],
-    [
-     "2026-12-18",
-     20995
-    ]
-   ],
-   "price_change": -1799,
-   "gone": false,
-   "flags": [
     "no-basic-warranty"
    ]
   },
@@ -1151,6 +1160,7 @@
    "juniper": null,
    "deal_by": "CarGurus",
    "listed": "2026-11-21",
+   "deal": "HIGH",
    "sources": [
     "kbb",
     "cargurus",
@@ -1193,6 +1203,75 @@
    "flags": [
     "branded-title",
     "no-basic-warranty"
+   ]
+  },
+  {
+   "vin": "5YJ3E1EAXMF017563",
+   "source": "kbb",
+   "url": "https://www.kbb.com/cars-for-sale/vehicle/796797426",
+   "year": 2021,
+   "make": "Tesla",
+   "model": "Model 3",
+   "trim": "Standard Range Plus",
+   "drive": "RWD",
+   "price": 21499,
+   "miles": 46223,
+   "color": "Black",
+   "dealer": "CarVision of Maple Shade",
+   "where": "Maple Shade, NJ",
+   "state": "NJ",
+   "distance": 64,
+   "accidents": 0,
+   "owners": 1,
+   "clean_title": false,
+   "kbb_fair": 24440,
+   "image": "https://images.autotrader.com/hn/c/f5784510fa5a4a8d94af26c14534af3d.jpg",
+   "search": "2021-2023 Tesla Model 3",
+   "juniper": null,
+   "deal_by": "CarGurus",
+   "listed": "2026-11-28",
+   "deal": "HIGH",
+   "sources": [
+    "kbb",
+    "cargurus",
+    "truecar"
+   ],
+   "also": [
+    {
+     "source": "cargurus",
+     "url": "https://www.cargurus.com/details/464859028",
+     "price": 21499
+    },
+    {
+     "source": "truecar",
+     "url": "https://www.truecar.com/used-cars-for-sale/listing/5YJ3E1EAXMF017563/",
+     "price": 21999
+    }
+   ],
+   "first_seen": "2026-11-21",
+   "last_seen": "2026-12-18",
+   "price_history": [
+    [
+     "2026-11-21",
+     22798
+    ],
+    [
+     "2026-11-29",
+     22799
+    ],
+    [
+     "2026-12-02",
+     21999
+    ],
+    [
+     "2026-12-18",
+     21499
+    ]
+   ],
+   "price_change": -1299,
+   "gone": false,
+   "flags": [
+    "branded-title"
    ]
   },
   {
@@ -1262,74 +1341,6 @@
    ]
   },
   {
-   "vin": "5YJ3E1EAXMF017563",
-   "source": "kbb",
-   "url": "https://www.kbb.com/cars-for-sale/vehicle/796797426",
-   "year": 2021,
-   "make": "Tesla",
-   "model": "Model 3",
-   "trim": "Standard Range Plus",
-   "drive": "RWD",
-   "price": 21499,
-   "miles": 46223,
-   "color": "Black",
-   "dealer": "CarVision of Maple Shade",
-   "where": "Maple Shade, NJ",
-   "state": "NJ",
-   "distance": 64,
-   "accidents": 0,
-   "owners": 1,
-   "clean_title": false,
-   "kbb_fair": 24440,
-   "image": "https://images.autotrader.com/hn/c/f5784510fa5a4a8d94af26c14534af3d.jpg",
-   "search": "2021-2023 Tesla Model 3",
-   "juniper": null,
-   "deal_by": "CarGurus",
-   "listed": "2026-11-28",
-   "sources": [
-    "kbb",
-    "cargurus",
-    "truecar"
-   ],
-   "also": [
-    {
-     "source": "cargurus",
-     "url": "https://www.cargurus.com/details/464859028",
-     "price": 21499
-    },
-    {
-     "source": "truecar",
-     "url": "https://www.truecar.com/used-cars-for-sale/listing/5YJ3E1EAXMF017563/",
-     "price": 21999
-    }
-   ],
-   "first_seen": "2026-11-21",
-   "last_seen": "2026-12-18",
-   "price_history": [
-    [
-     "2026-11-21",
-     22798
-    ],
-    [
-     "2026-11-29",
-     22799
-    ],
-    [
-     "2026-12-02",
-     21999
-    ],
-    [
-     "2026-12-18",
-     21499
-    ]
-   ],
-   "price_change": -1299,
-   "gone": false,
-   "flags": [
-    "branded-title"
-   ]
-  },
-  {
    "vin": "5YJ3E1EAXMF092781",
    "source": "kbb",
    "url": "https://www.kbb.com/cars-for-sale/vehicle/791189961",
@@ -1354,10 +1365,12 @@
    "juniper": null,
    "deal_by": "CarGurus",
    "listed": "2026-09-21",
+   "deal": "HIGH",
    "sources": [
     "kbb",
     "cargurus",
-    "truecar"
+    "truecar",
+    "cars.com"
    ],
    "also": [
     {
@@ -1368,6 +1381,11 @@
     {
      "source": "truecar",
      "url": "https://www.truecar.com/used-cars-for-sale/listing/5YJ3E1EAXMF092781/",
+     "price": 22499
+    },
+    {
+     "source": "cars.com",
+     "url": "https://www.cars.com/vehicledetail/66fef2b8-26b3-4230-91f7-55a7a04765ac/",
      "price": 22499
     }
    ],
@@ -1472,7 +1490,7 @@
    "accidents": 0,
    "owners": 3,
    "clean_title": true,
-   "deal": "GOOD",
+   "deal": "FAIR",
    "image": "https://listings-prod.tcimg.net/listings/152669/19/74/5YJ3E1EA2NF287419/001_2026100504.jpg",
    "search": "2021-2023 Tesla Model 3",
    "juniper": null,
@@ -1482,8 +1500,7 @@
    "sources": [
     "truecar",
     "kbb",
-    "cargurus",
-    "cars.com"
+    "cargurus"
    ],
    "also": [
     {
@@ -1494,11 +1511,6 @@
     {
      "source": "cargurus",
      "url": "https://www.cargurus.com/details/460220276",
-     "price": 21500
-    },
-    {
-     "source": "cars.com",
-     "url": "https://www.cars.com/vehicledetail/2c343120-772a-40b9-9882-5e9ea8223838/",
      "price": 21500
     }
    ],
@@ -1534,7 +1546,7 @@
    "accidents": null,
    "owners": null,
    "clean_title": null,
-   "image": "https://cdnblob.fastly.carvana.io/3007106623/post-large/normalized/zoomcrop/3007106623-edc-02.jpg?v=2026.12.18_4.55.20",
+   "image": "https://cdnblob.fastly.carvana.io/3007106623/post-large/normalized/zoomcrop/3007106623-edc-02.jpg?v=2026.12.18_10.59.12",
    "search": "2021-2023 Tesla Model 3",
    "juniper": null,
    "sources": [
@@ -1573,7 +1585,7 @@
    "accidents": null,
    "owners": null,
    "clean_title": null,
-   "image": "https://cdnblob.fastly.carvana.io/3006986960/post-large/normalized/zoomcrop/3006986960-edc-02.jpg?v=2026.12.18_4.55.20",
+   "image": "https://cdnblob.fastly.carvana.io/3006986960/post-large/normalized/zoomcrop/3006986960-edc-02.jpg?v=2026.12.18_10.59.12",
    "search": "2021-2023 Tesla Model 3",
    "juniper": null,
    "sources": [
@@ -1616,7 +1628,7 @@
    "accidents": null,
    "owners": null,
    "clean_title": null,
-   "image": "https://cdnblob.fastly.carvana.io/3007101456/post-large/normalized/zoomcrop/3007101456-edc-02.jpg?v=2026.12.18_4.55.20",
+   "image": "https://cdnblob.fastly.carvana.io/3007101456/post-large/normalized/zoomcrop/3007101456-edc-02.jpg?v=2026.12.18_10.59.12",
    "search": "2021-2023 Tesla Model 3",
    "juniper": null,
    "sources": [
@@ -1659,7 +1671,7 @@
    "accidents": null,
    "owners": null,
    "clean_title": null,
-   "image": "https://cdnblob.fastly.carvana.io/3007219328/post-large/normalized/zoomcrop/3007219328-edc-02.jpg?v=2026.12.18_4.55.20",
+   "image": "https://cdnblob.fastly.carvana.io/3007219328/post-large/normalized/zoomcrop/3007219328-edc-02.jpg?v=2026.12.18_10.59.12",
    "search": "2021-2023 Tesla Model 3",
    "juniper": null,
    "sources": [
@@ -1698,7 +1710,7 @@
    "accidents": null,
    "owners": null,
    "clean_title": null,
-   "image": "https://cdnblob.fastly.carvana.io/3006751653/post-large/normalized/zoomcrop/3006751653-edc-02.jpg?v=2026.12.18_4.55.49",
+   "image": "https://cdnblob.fastly.carvana.io/3006751653/post-large/normalized/zoomcrop/3006751653-edc-02.jpg?v=2026.12.18_10.59.40",
    "search": "2017-2023 Tesla Model S",
    "juniper": null,
    "sources": [
@@ -1737,7 +1749,7 @@
    "accidents": null,
    "owners": null,
    "clean_title": null,
-   "image": "https://cdnblob.fastly.carvana.io/3007140255/post-large/normalized/zoomcrop/3007140255-edc-02.jpg?v=2026.12.18_4.55.49",
+   "image": "https://cdnblob.fastly.carvana.io/3007140255/post-large/normalized/zoomcrop/3007140255-edc-02.jpg?v=2026.12.18_10.59.40",
    "search": "2017-2023 Tesla Model S",
    "juniper": null,
    "sources": [
@@ -2532,57 +2544,6 @@
    ]
   },
   {
-   "vin": "5YJ3E1EA4PF403903",
-   "source": "kbb",
-   "url": "https://www.kbb.com/cars-for-sale/vehicle/798185275",
-   "year": 2023,
-   "make": "Tesla",
-   "model": "Model 3",
-   "trim": "Standard Range",
-   "drive": "RWD",
-   "price": 22495,
-   "miles": 51560,
-   "color": "Pearl White Multi-coat",
-   "dealer": "Automotive Avenues",
-   "where": "Wall, NJ",
-   "state": "NJ",
-   "distance": 34,
-   "accidents": 1,
-   "owners": 1,
-   "clean_title": true,
-   "kbb_fair": 26040,
-   "image": "https://images.autotrader.com/hn/c/1016a216b10b4c0091ea788da5f67286.jpg",
-   "search": "2021-2023 Tesla Model 3",
-   "juniper": null,
-   "listed": "2026-12-09",
-   "deal": "FAIR",
-   "sources": [
-    "kbb",
-    "truecar"
-   ],
-   "also": [
-    {
-     "source": "truecar",
-     "url": "https://www.truecar.com/used-cars-for-sale/listing/5YJ3E1EA4PF403903/",
-     "price": 23493
-    }
-   ],
-   "first_seen": "2026-12-09",
-   "last_seen": "2026-12-18",
-   "price_history": [
-    [
-     "2026-12-09",
-     22495
-    ]
-   ],
-   "price_change": 0,
-   "gone": false,
-   "flags": [
-    "accident",
-    "no-basic-warranty"
-   ]
-  },
-  {
    "vin": "5YJ3E1EA6MF021027",
    "source": "carvana",
    "url": "https://www.carvana.com/vehicle/4906407",
@@ -2600,7 +2561,7 @@
    "accidents": null,
    "owners": null,
    "clean_title": null,
-   "image": "https://cdnblob.fastly.carvana.io/3007010630/post-large/normalized/zoomcrop/3007010630-edc-02.jpg?v=2026.12.18_4.55.20",
+   "image": "https://cdnblob.fastly.carvana.io/3007010630/post-large/normalized/zoomcrop/3007010630-edc-02.jpg?v=2026.12.18_10.59.12",
    "search": "2021-2023 Tesla Model 3",
    "juniper": null,
    "sources": [
@@ -2781,46 +2742,7 @@
    "accidents": null,
    "owners": null,
    "clean_title": null,
-   "image": "https://cdnblob.fastly.carvana.io/3007260088/post-large/normalized/zoomcrop/3007260088-edc-02.jpg?v=2026.12.18_4.55.20",
-   "search": "2021-2023 Tesla Model 3",
-   "juniper": null,
-   "sources": [
-    "carvana"
-   ],
-   "also": [],
-   "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18",
-   "price_history": [
-    [
-     "2026-12-18",
-     22990
-    ]
-   ],
-   "price_change": 0,
-   "gone": false,
-   "flags": [
-    "no-basic-warranty"
-   ]
-  },
-  {
-   "vin": "5YJ3E1EB9MF036310",
-   "source": "carvana",
-   "url": "https://www.carvana.com/vehicle/4888227",
-   "year": 2021,
-   "make": "Tesla",
-   "model": "Model 3",
-   "trim": "Long Range",
-   "price": 22990,
-   "miles": 96735,
-   "color": "White",
-   "dealer": "Carvana",
-   "where": "Delivered by Carvana",
-   "state": null,
-   "distance": null,
-   "accidents": null,
-   "owners": null,
-   "clean_title": null,
-   "image": "https://cdnblob.fastly.carvana.io/3006988443/post-large/normalized/zoomcrop/3006988443-edc-02.jpg?v=2026.12.18_4.55.20",
+   "image": "https://cdnblob.fastly.carvana.io/3007260088/post-large/normalized/zoomcrop/3007260088-edc-02.jpg?v=2026.12.18_10.59.12",
    "search": "2021-2023 Tesla Model 3",
    "juniper": null,
    "sources": [
@@ -2859,7 +2781,7 @@
    "accidents": null,
    "owners": null,
    "clean_title": null,
-   "image": "https://cdnblob.fastly.carvana.io/3007068782/post-large/normalized/zoomcrop/3007068782-edc-02.jpg?v=2026.12.18_4.55.20",
+   "image": "https://cdnblob.fastly.carvana.io/3007068782/post-large/normalized/zoomcrop/3007068782-edc-02.jpg?v=2026.12.18_10.59.12",
    "search": "2021-2023 Tesla Model 3",
    "juniper": null,
    "sources": [
@@ -2871,6 +2793,84 @@
    "price_history": [
     [
      "2026-11-26",
+     22990
+    ]
+   ],
+   "price_change": 0,
+   "gone": false,
+   "flags": [
+    "no-basic-warranty"
+   ]
+  },
+  {
+   "vin": "5YJ3E1EB9MF036310",
+   "source": "carvana",
+   "url": "https://www.carvana.com/vehicle/4888227",
+   "year": 2021,
+   "make": "Tesla",
+   "model": "Model 3",
+   "trim": "Long Range",
+   "price": 22990,
+   "miles": 96735,
+   "color": "White",
+   "dealer": "Carvana",
+   "where": "Delivered by Carvana",
+   "state": null,
+   "distance": null,
+   "accidents": null,
+   "owners": null,
+   "clean_title": null,
+   "image": "https://cdnblob.fastly.carvana.io/3006988443/post-large/normalized/zoomcrop/3006988443-edc-02.jpg?v=2026.12.18_10.59.12",
+   "search": "2021-2023 Tesla Model 3",
+   "juniper": null,
+   "sources": [
+    "carvana"
+   ],
+   "also": [],
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "price_history": [
+    [
+     "2026-12-18",
+     22990
+    ]
+   ],
+   "price_change": 0,
+   "gone": false,
+   "flags": [
+    "no-basic-warranty"
+   ]
+  },
+  {
+   "vin": "5YJ3E1EA5NF356748",
+   "source": "carvana",
+   "url": "https://www.carvana.com/vehicle/4743877",
+   "year": 2022,
+   "make": "Tesla",
+   "model": "Model 3",
+   "trim": "Standard",
+   "price": 22990,
+   "miles": 82111,
+   "color": "Black",
+   "dealer": "Carvana",
+   "where": "Delivered by Carvana",
+   "state": null,
+   "distance": null,
+   "accidents": null,
+   "owners": null,
+   "clean_title": null,
+   "image": "https://cdnblob.fastly.carvana.io/3006605157/post-large/normalized/zoomcrop/3006605157-edc-02.jpg?v=2026.12.18_10.59.12",
+   "search": "2021-2023 Tesla Model 3",
+   "juniper": null,
+   "sources": [
+    "carvana"
+   ],
+   "also": [],
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "price_history": [
+    [
+     "2026-12-18",
      22990
     ]
    ],
@@ -2898,7 +2898,7 @@
    "accidents": null,
    "owners": null,
    "clean_title": null,
-   "image": "https://cdnblob.fastly.carvana.io/3007226790/post-large/normalized/zoomcrop/3007226790-edc-02.jpg?v=2026.12.18_4.55.20",
+   "image": "https://cdnblob.fastly.carvana.io/3007226790/post-large/normalized/zoomcrop/3007226790-edc-02.jpg?v=2026.12.18_10.59.12",
    "search": "2021-2023 Tesla Model 3",
    "juniper": null,
    "sources": [
@@ -2910,45 +2910,6 @@
    "price_history": [
     [
      "2026-12-18",
-     22990
-    ]
-   ],
-   "price_change": 0,
-   "gone": false,
-   "flags": [
-    "no-basic-warranty"
-   ]
-  },
-  {
-   "vin": "5YJ3E1EA2PF432851",
-   "source": "carvana",
-   "url": "https://www.carvana.com/vehicle/4900698",
-   "year": 2023,
-   "make": "Tesla",
-   "model": "Model 3",
-   "trim": "Standard",
-   "price": 22990,
-   "miles": 91632,
-   "color": "Gray",
-   "dealer": "Carvana",
-   "where": "Delivered by Carvana",
-   "state": null,
-   "distance": null,
-   "accidents": null,
-   "owners": null,
-   "clean_title": null,
-   "image": "https://cdnblob.fastly.carvana.io/3006967204/post-large/normalized/zoomcrop/3006967204-edc-02.jpg?v=2026.12.18_4.55.20",
-   "search": "2021-2023 Tesla Model 3",
-   "juniper": null,
-   "sources": [
-    "carvana"
-   ],
-   "also": [],
-   "first_seen": "2026-12-02",
-   "last_seen": "2026-12-18",
-   "price_history": [
-    [
-     "2026-12-02",
      22990
     ]
    ],
@@ -2976,7 +2937,7 @@
    "accidents": null,
    "owners": null,
    "clean_title": null,
-   "image": "https://cdnblob.fastly.carvana.io/3007083769/post-large/normalized/zoomcrop/3007083769-edc-02.jpg?v=2026.12.18_4.55.20",
+   "image": "https://cdnblob.fastly.carvana.io/3007083769/post-large/normalized/zoomcrop/3007083769-edc-02.jpg?v=2026.12.18_10.59.12",
    "search": "2021-2023 Tesla Model 3",
    "juniper": null,
    "sources": [
@@ -3000,6 +2961,45 @@
     ]
    ],
    "price_change": -1000,
+   "gone": false,
+   "flags": [
+    "no-basic-warranty"
+   ]
+  },
+  {
+   "vin": "5YJ3E1EA2PF432851",
+   "source": "carvana",
+   "url": "https://www.carvana.com/vehicle/4900698",
+   "year": 2023,
+   "make": "Tesla",
+   "model": "Model 3",
+   "trim": "Standard",
+   "price": 22990,
+   "miles": 91632,
+   "color": "Gray",
+   "dealer": "Carvana",
+   "where": "Delivered by Carvana",
+   "state": null,
+   "distance": null,
+   "accidents": null,
+   "owners": null,
+   "clean_title": null,
+   "image": "https://cdnblob.fastly.carvana.io/3006967204/post-large/normalized/zoomcrop/3006967204-edc-02.jpg?v=2026.12.18_10.59.12",
+   "search": "2021-2023 Tesla Model 3",
+   "juniper": null,
+   "sources": [
+    "carvana"
+   ],
+   "also": [],
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-18",
+   "price_history": [
+    [
+     "2026-12-02",
+     22990
+    ]
+   ],
+   "price_change": 0,
    "gone": false,
    "flags": [
     "no-basic-warranty"
@@ -3112,7 +3112,7 @@
    "model": "Model 3",
    "trim": "Long Range AWD",
    "drive": "ALL_WHEEL_DRIVE",
-   "price": 23289,
+   "price": 23201,
    "miles": 59352,
    "color": "White",
    "dealer": "Route 23 Nissan",
@@ -3166,11 +3166,62 @@
     [
      "2026-12-11",
      23289
+    ],
+    [
+     "2026-12-18",
+     23201
     ]
    ],
-   "price_change": -2825,
+   "price_change": -2913,
    "gone": false,
    "flags": [
+    "no-basic-warranty"
+   ]
+  },
+  {
+   "vin": "5YJ3E1EA4PF403903",
+   "source": "truecar",
+   "url": "https://www.truecar.com/used-cars-for-sale/listing/5YJ3E1EA4PF403903/",
+   "year": 2023,
+   "make": "Tesla",
+   "model": "Model 3",
+   "trim": "RWD",
+   "drive": "RWD",
+   "price": 23493,
+   "miles": 51560,
+   "color": "Pearl White Multi-Coat",
+   "dealer": "Automotive Avenues LLC",
+   "where": "Wall Township, NJ",
+   "state": "NJ",
+   "distance": 34,
+   "listed": "2026-12-09",
+   "accidents": 1,
+   "owners": 1,
+   "clean_title": true,
+   "deal": "FAIR",
+   "image": "https://listings-prod.tcimg.net/listings/19520/03/39/5YJ3E1EA4PF403903/001_2026120921.jpg",
+   "search": "2021-2023 Tesla Model 3",
+   "juniper": null,
+   "sources": [
+    "truecar"
+   ],
+   "also": [],
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-18",
+   "price_history": [
+    [
+     "2026-12-09",
+     22495
+    ],
+    [
+     "2026-12-18",
+     23493
+    ]
+   ],
+   "price_change": 998,
+   "gone": false,
+   "flags": [
+    "accident",
     "no-basic-warranty"
    ]
   },
@@ -3198,6 +3249,7 @@
    "search": "2021-2023 Tesla Model 3",
    "juniper": null,
    "listed": "2026-09-23",
+   "deal": "EXCELLENT",
    "sources": [
     "kbb",
     "truecar"
@@ -3326,6 +3378,49 @@
    ]
   },
   {
+   "vin": "5YJ3E1EA1MF854699",
+   "source": "carvana",
+   "url": "https://www.carvana.com/vehicle/4946260",
+   "year": 2021,
+   "make": "Tesla",
+   "model": "Model 3",
+   "trim": "Standard Range Plus",
+   "price": 23590,
+   "miles": 73825,
+   "color": "White",
+   "dealer": "Carvana",
+   "where": "Delivered by Carvana",
+   "state": null,
+   "distance": null,
+   "accidents": null,
+   "owners": null,
+   "clean_title": null,
+   "image": "https://cdnblob.fastly.carvana.io/3007126835/post-large/normalized/zoomcrop/3007126835-edc-02.jpg?v=2026.12.18_10.59.12",
+   "search": "2021-2023 Tesla Model 3",
+   "juniper": null,
+   "sources": [
+    "carvana"
+   ],
+   "also": [],
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-18",
+   "price_history": [
+    [
+     "2026-12-09",
+     23990
+    ],
+    [
+     "2026-12-18",
+     23590
+    ]
+   ],
+   "price_change": -400,
+   "gone": false,
+   "flags": [
+    "no-basic-warranty"
+   ]
+  },
+  {
    "vin": "5YJ3E1EA2NF101524",
    "source": "carvana",
    "url": "https://www.carvana.com/vehicle/4937133",
@@ -3343,7 +3438,7 @@
    "accidents": null,
    "owners": null,
    "clean_title": null,
-   "image": "https://cdnblob.fastly.carvana.io/3007085252/post-large/normalized/zoomcrop/3007085252-edc-02.jpg?v=2026.12.18_4.55.20",
+   "image": "https://cdnblob.fastly.carvana.io/3007085252/post-large/normalized/zoomcrop/3007085252-edc-02.jpg?v=2026.12.18_10.59.12",
    "search": "2021-2023 Tesla Model 3",
    "juniper": null,
    "sources": [
@@ -3373,49 +3468,6 @@
    ]
   },
   {
-   "vin": "5YJ3E1EA1MF854699",
-   "source": "carvana",
-   "url": "https://www.carvana.com/vehicle/4946260",
-   "year": 2021,
-   "make": "Tesla",
-   "model": "Model 3",
-   "trim": "Standard Range Plus",
-   "price": 23590,
-   "miles": 73825,
-   "color": "White",
-   "dealer": "Carvana",
-   "where": "Delivered by Carvana",
-   "state": null,
-   "distance": null,
-   "accidents": null,
-   "owners": null,
-   "clean_title": null,
-   "image": "https://cdnblob.fastly.carvana.io/3007126835/post-large/normalized/zoomcrop/3007126835-edc-02.jpg?v=2026.12.18_4.55.20",
-   "search": "2021-2023 Tesla Model 3",
-   "juniper": null,
-   "sources": [
-    "carvana"
-   ],
-   "also": [],
-   "first_seen": "2026-12-09",
-   "last_seen": "2026-12-18",
-   "price_history": [
-    [
-     "2026-12-09",
-     23990
-    ],
-    [
-     "2026-12-18",
-     23590
-    ]
-   ],
-   "price_change": -400,
-   "gone": false,
-   "flags": [
-    "no-basic-warranty"
-   ]
-  },
-  {
    "vin": "5YJ3E1EB9MF033326",
    "source": "carvana",
    "url": "https://www.carvana.com/vehicle/4920263",
@@ -3433,7 +3485,7 @@
    "accidents": null,
    "owners": null,
    "clean_title": null,
-   "image": "https://cdnblob.fastly.carvana.io/3007016648/post-large/normalized/zoomcrop/3007016648-edc-02.jpg?v=2026.12.18_4.55.20",
+   "image": "https://cdnblob.fastly.carvana.io/3007016648/post-large/normalized/zoomcrop/3007016648-edc-02.jpg?v=2026.12.18_10.59.12",
    "search": "2021-2023 Tesla Model 3",
    "juniper": null,
    "sources": [
@@ -3453,6 +3505,45 @@
     ]
    ],
    "price_change": -400,
+   "gone": false,
+   "flags": [
+    "no-basic-warranty"
+   ]
+  },
+  {
+   "vin": "5YJ3E1EA7MF020842",
+   "source": "carvana",
+   "url": "https://www.carvana.com/vehicle/4951908",
+   "year": 2021,
+   "make": "Tesla",
+   "model": "Model 3",
+   "trim": "Standard Range Plus",
+   "price": 23590,
+   "miles": 73063,
+   "color": "Gray",
+   "dealer": "Carvana",
+   "where": "Delivered by Carvana",
+   "state": null,
+   "distance": null,
+   "accidents": null,
+   "owners": null,
+   "clean_title": null,
+   "image": "https://cdnblob.fastly.carvana.io/3007121300/post-large/normalized/zoomcrop/3007121300-edc-02.jpg?v=2026.12.18_10.59.12",
+   "search": "2021-2023 Tesla Model 3",
+   "juniper": null,
+   "sources": [
+    "carvana"
+   ],
+   "also": [],
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-18",
+   "price_history": [
+    [
+     "2026-12-12",
+     23590
+    ]
+   ],
+   "price_change": 0,
    "gone": false,
    "flags": [
     "no-basic-warranty"
@@ -3496,45 +3587,6 @@
     ]
    ],
    "price_change": -400,
-   "gone": false,
-   "flags": [
-    "no-basic-warranty"
-   ]
-  },
-  {
-   "vin": "5YJ3E1EA7MF020842",
-   "source": "carvana",
-   "url": "https://www.carvana.com/vehicle/4951908",
-   "year": 2021,
-   "make": "Tesla",
-   "model": "Model 3",
-   "trim": "Standard Range Plus",
-   "price": 23590,
-   "miles": 73063,
-   "color": "Gray",
-   "dealer": "Carvana",
-   "where": "Delivered by Carvana",
-   "state": null,
-   "distance": null,
-   "accidents": null,
-   "owners": null,
-   "clean_title": null,
-   "image": "https://cdnblob.fastly.carvana.io/3007121300/post-large/normalized/zoomcrop/3007121300-edc-02.jpg?v=2026.12.18_4.55.20",
-   "search": "2021-2023 Tesla Model 3",
-   "juniper": null,
-   "sources": [
-    "carvana"
-   ],
-   "also": [],
-   "first_seen": "2026-12-12",
-   "last_seen": "2026-12-18",
-   "price_history": [
-    [
-     "2026-12-12",
-     23590
-    ]
-   ],
-   "price_change": 0,
    "gone": false,
    "flags": [
     "no-basic-warranty"
@@ -3668,6 +3720,68 @@
    ]
   },
   {
+   "vin": "5YJ3E1EB0NF108190",
+   "source": "kbb",
+   "url": "https://www.kbb.com/cars-for-sale/vehicle/798635079",
+   "year": 2022,
+   "make": "Tesla",
+   "model": "Model 3",
+   "trim": "Long Range",
+   "drive": "AWD4WD",
+   "price": 23699,
+   "miles": 87398,
+   "color": "Red Multi-coat",
+   "dealer": "Holman Lincoln Mt Laurel",
+   "where": "Mount Laurel, NJ",
+   "state": "NJ",
+   "distance": 64,
+   "accidents": 0,
+   "owners": 1,
+   "clean_title": true,
+   "kbb_fair": 22540,
+   "image": "https://images.autotrader.com/hn/c/e5e393a4780640e0899f0039c4cdb302.jpg",
+   "search": "2021-2023 Tesla Model 3",
+   "juniper": null,
+   "deal": "FAIR",
+   "deal_by": "CarGurus",
+   "cg_value": 24381,
+   "listed": "2026-12-15",
+   "sources": [
+    "kbb",
+    "cargurus",
+    "truecar"
+   ],
+   "also": [
+    {
+     "source": "cargurus",
+     "url": "https://www.cargurus.com/details/466840983",
+     "price": 23699
+    },
+    {
+     "source": "truecar",
+     "url": "https://www.truecar.com/used-cars-for-sale/listing/5YJ3E1EB0NF108190/",
+     "price": 24498
+    }
+   ],
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "price_history": [
+    [
+     "2026-12-18",
+     23999
+    ],
+    [
+     "2026-12-18",
+     23699
+    ]
+   ],
+   "price_change": -300,
+   "gone": false,
+   "flags": [
+    "no-basic-warranty"
+   ]
+  },
+  {
    "vin": "5YJ3E1EA9PF626017",
    "source": "cargurus",
    "url": "https://www.cargurus.com/details/465940453",
@@ -3750,65 +3864,6 @@
    "flags": []
   },
   {
-   "vin": "5YJ3E1EB2MF992793",
-   "source": "truecar",
-   "url": "https://www.truecar.com/used-cars-for-sale/listing/5YJ3E1EB2MF992793/",
-   "year": 2021,
-   "make": "Tesla",
-   "model": "Model 3",
-   "trim": "Long Range Dual Motor AWD",
-   "drive": "AWD",
-   "price": 23799,
-   "miles": 65869,
-   "color": "Pearl White Multi-Coat",
-   "dealer": "CarVision of Trooper",
-   "where": "Trooper, PA",
-   "state": "PA",
-   "distance": 70,
-   "listed": "2026-12-12",
-   "accidents": 1,
-   "owners": 1,
-   "clean_title": false,
-   "deal": null,
-   "image": "https://listings-prod.tcimg.net/listings/48120/93/27/5YJ3E1EB2MF992793/001_2026121306.jpg",
-   "search": "2021-2023 Tesla Model 3",
-   "juniper": null,
-   "kbb_fair": 24230,
-   "deal_by": "CarGurus",
-   "sources": [
-    "truecar",
-    "kbb",
-    "cargurus"
-   ],
-   "also": [
-    {
-     "source": "kbb",
-     "url": "https://www.kbb.com/cars-for-sale/vehicle/798466177",
-     "price": 23799
-    },
-    {
-     "source": "cargurus",
-     "url": "https://www.cargurus.com/details/466703054",
-     "price": 23799
-    }
-   ],
-   "first_seen": "2026-12-12",
-   "last_seen": "2026-12-18",
-   "price_history": [
-    [
-     "2026-12-12",
-     23799
-    ]
-   ],
-   "price_change": 0,
-   "gone": false,
-   "flags": [
-    "branded-title",
-    "accident",
-    "no-basic-warranty"
-   ]
-  },
-  {
    "vin": "5YJ3E1EA2NF245672",
    "source": "truecar",
    "url": "https://www.truecar.com/used-cars-for-sale/listing/5YJ3E1EA2NF245672/",
@@ -3828,7 +3883,7 @@
    "accidents": 0,
    "owners": 2,
    "clean_title": null,
-   "deal": null,
+   "deal": "FAIR",
    "image": "https://listings-prod.tcimg.net/listings/220075/72/56/5YJ3E1EA2NF245672/001_2026112608.jpg",
    "search": "2021-2023 Tesla Model 3",
    "juniper": null,
@@ -3871,6 +3926,71 @@
    ]
   },
   {
+   "vin": "5YJ3E1EB2MF992793",
+   "source": "truecar",
+   "url": "https://www.truecar.com/used-cars-for-sale/listing/5YJ3E1EB2MF992793/",
+   "year": 2021,
+   "make": "Tesla",
+   "model": "Model 3",
+   "trim": "Long Range Dual Motor AWD",
+   "drive": "AWD",
+   "price": 23799,
+   "miles": 65869,
+   "color": "Pearl White Multi-Coat",
+   "dealer": "CarVision of Trooper",
+   "where": "Trooper, PA",
+   "state": "PA",
+   "distance": 70,
+   "listed": "2026-12-12",
+   "accidents": 1,
+   "owners": 1,
+   "clean_title": false,
+   "deal": "HIGH",
+   "image": "https://listings-prod.tcimg.net/listings/48120/93/27/5YJ3E1EB2MF992793/001_2026121306.jpg",
+   "search": "2021-2023 Tesla Model 3",
+   "juniper": null,
+   "kbb_fair": 24230,
+   "deal_by": "CarGurus",
+   "sources": [
+    "truecar",
+    "kbb",
+    "cargurus",
+    "cars.com"
+   ],
+   "also": [
+    {
+     "source": "kbb",
+     "url": "https://www.kbb.com/cars-for-sale/vehicle/798466177",
+     "price": 23799
+    },
+    {
+     "source": "cargurus",
+     "url": "https://www.cargurus.com/details/466703054",
+     "price": 23799
+    },
+    {
+     "source": "cars.com",
+     "url": "https://www.cars.com/vehicledetail/55ced85d-6501-4b82-bd61-b271494ca2d8/",
+     "price": 23799
+    }
+   ],
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-18",
+   "price_history": [
+    [
+     "2026-12-12",
+     23799
+    ]
+   ],
+   "price_change": 0,
+   "gone": false,
+   "flags": [
+    "branded-title",
+    "accident",
+    "no-basic-warranty"
+   ]
+  },
+  {
    "vin": "5YJ3E1EB8MF936664",
    "source": "truecar",
    "url": "https://www.truecar.com/used-cars-for-sale/listing/5YJ3E1EB8MF936664/",
@@ -3890,7 +4010,7 @@
    "accidents": 0,
    "owners": 1,
    "clean_title": false,
-   "deal": null,
+   "deal": "HIGH",
    "image": "https://listings-prod.tcimg.net/listings/48120/64/66/5YJ3E1EB8MF936664/001_2026120121.jpg",
    "search": "2021-2023 Tesla Model 3",
    "juniper": null,
@@ -3937,6 +4057,45 @@
    ]
   },
   {
+   "vin": "5YJ3E1EA4MF859461",
+   "source": "carvana",
+   "url": "https://www.carvana.com/vehicle/4983247",
+   "year": 2021,
+   "make": "Tesla",
+   "model": "Model 3",
+   "trim": "Standard Range Plus",
+   "price": 23990,
+   "miles": 73048,
+   "color": "Blue",
+   "dealer": "Carvana",
+   "where": "Delivered by Carvana",
+   "state": null,
+   "distance": null,
+   "accidents": null,
+   "owners": null,
+   "clean_title": null,
+   "image": "https://cdnblob.fastly.carvana.io/3007183747/post-large/normalized/zoomcrop/3007183747-edc-02.jpg?v=2026.12.18_10.59.12",
+   "search": "2021-2023 Tesla Model 3",
+   "juniper": null,
+   "sources": [
+    "carvana"
+   ],
+   "also": [],
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "price_history": [
+    [
+     "2026-12-18",
+     23990
+    ]
+   ],
+   "price_change": 0,
+   "gone": false,
+   "flags": [
+    "no-basic-warranty"
+   ]
+  },
+  {
    "vin": "5YJ3E1EB5NF191728",
    "source": "carvana",
    "url": "https://www.carvana.com/vehicle/4934209",
@@ -3954,7 +4113,7 @@
    "accidents": null,
    "owners": null,
    "clean_title": null,
-   "image": "https://cdnblob.fastly.carvana.io/3007097577/post-large/normalized/zoomcrop/3007097577-edc-02.jpg?v=2026.12.18_4.55.20",
+   "image": "https://cdnblob.fastly.carvana.io/3007097577/post-large/normalized/zoomcrop/3007097577-edc-02.jpg?v=2026.12.18_10.59.12",
    "search": "2021-2023 Tesla Model 3",
    "juniper": null,
    "sources": [
@@ -3984,45 +4143,6 @@
    ]
   },
   {
-   "vin": "5YJ3E1EA4MF859461",
-   "source": "carvana",
-   "url": "https://www.carvana.com/vehicle/4983247",
-   "year": 2021,
-   "make": "Tesla",
-   "model": "Model 3",
-   "trim": "Standard Range Plus",
-   "price": 23990,
-   "miles": 73048,
-   "color": "Blue",
-   "dealer": "Carvana",
-   "where": "Delivered by Carvana",
-   "state": null,
-   "distance": null,
-   "accidents": null,
-   "owners": null,
-   "clean_title": null,
-   "image": "https://cdnblob.fastly.carvana.io/3007183747/post-large/normalized/zoomcrop/3007183747-edc-02.jpg?v=2026.12.18_4.55.20",
-   "search": "2021-2023 Tesla Model 3",
-   "juniper": null,
-   "sources": [
-    "carvana"
-   ],
-   "also": [],
-   "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18",
-   "price_history": [
-    [
-     "2026-12-18",
-     23990
-    ]
-   ],
-   "price_change": 0,
-   "gone": false,
-   "flags": [
-    "no-basic-warranty"
-   ]
-  },
-  {
    "vin": "5YJ3E1EA0PF448093",
    "source": "carvana",
    "url": "https://www.carvana.com/vehicle/4898889",
@@ -4040,7 +4160,7 @@
    "accidents": null,
    "owners": null,
    "clean_title": null,
-   "image": "https://cdnblob.fastly.carvana.io/3006968053/post-large/normalized/zoomcrop/3006968053-edc-02.jpg?v=2026.12.18_4.55.20",
+   "image": "https://cdnblob.fastly.carvana.io/3006968053/post-large/normalized/zoomcrop/3006968053-edc-02.jpg?v=2026.12.18_10.59.12",
    "search": "2021-2023 Tesla Model 3",
    "juniper": null,
    "sources": [
@@ -4079,7 +4199,7 @@
    "accidents": null,
    "owners": null,
    "clean_title": null,
-   "image": "https://cdnblob.fastly.carvana.io/3007185550/post-large/normalized/zoomcrop/3007185550-edc-02.jpg?v=2026.12.18_4.55.20",
+   "image": "https://cdnblob.fastly.carvana.io/3007185550/post-large/normalized/zoomcrop/3007185550-edc-02.jpg?v=2026.12.18_10.59.12",
    "search": "2021-2023 Tesla Model 3",
    "juniper": null,
    "sources": [
@@ -4118,7 +4238,7 @@
    "accidents": null,
    "owners": null,
    "clean_title": null,
-   "image": "https://cdnblob.fastly.carvana.io/3007183985/post-large/normalized/zoomcrop/3007183985-edc-02.jpg?v=2026.12.18_4.55.20",
+   "image": "https://cdnblob.fastly.carvana.io/3007183985/post-large/normalized/zoomcrop/3007183985-edc-02.jpg?v=2026.12.18_10.59.12",
    "search": "2021-2023 Tesla Model 3",
    "juniper": null,
    "sources": [
@@ -4157,7 +4277,7 @@
    "accidents": null,
    "owners": null,
    "clean_title": null,
-   "image": "https://cdnblob.fastly.carvana.io/3007197379/post-large/normalized/zoomcrop/3007197379-edc-02.jpg?v=2026.12.18_4.55.20",
+   "image": "https://cdnblob.fastly.carvana.io/3007197379/post-large/normalized/zoomcrop/3007197379-edc-02.jpg?v=2026.12.18_10.59.12",
    "search": "2021-2023 Tesla Model 3",
    "juniper": null,
    "sources": [
@@ -4196,7 +4316,7 @@
    "accidents": null,
    "owners": null,
    "clean_title": null,
-   "image": "https://cdnblob.fastly.carvana.io/3007014663/post-large/normalized/zoomcrop/3007014663-edc-02.jpg?v=2026.12.18_4.55.49",
+   "image": "https://cdnblob.fastly.carvana.io/3007014663/post-large/normalized/zoomcrop/3007014663-edc-02.jpg?v=2026.12.18_10.59.40",
    "search": "2017-2023 Tesla Model S",
    "juniper": null,
    "sources": [
@@ -4612,64 +4732,6 @@
    ]
   },
   {
-   "vin": "5YJ3E1EB0NF108190",
-   "source": "kbb",
-   "url": "https://www.kbb.com/cars-for-sale/vehicle/798635079",
-   "year": 2022,
-   "make": "Tesla",
-   "model": "Model 3",
-   "trim": "Long Range",
-   "drive": "AWD4WD",
-   "price": 23999,
-   "miles": 87398,
-   "color": "Red Multi-coat",
-   "dealer": "Holman Lincoln Mt Laurel",
-   "where": "Mount Laurel, NJ",
-   "state": "NJ",
-   "distance": 64,
-   "accidents": 0,
-   "owners": 1,
-   "clean_title": true,
-   "kbb_fair": 22540,
-   "image": "https://images.autotrader.com/hn/c/e5e393a4780640e0899f0039c4cdb302.jpg",
-   "search": "2021-2023 Tesla Model 3",
-   "juniper": null,
-   "deal": "FAIR",
-   "deal_by": "CarGurus",
-   "cg_value": 24381,
-   "listed": "2026-12-15",
-   "sources": [
-    "kbb",
-    "cargurus",
-    "truecar"
-   ],
-   "also": [
-    {
-     "source": "cargurus",
-     "url": "https://www.cargurus.com/details/466840983",
-     "price": 23999
-    },
-    {
-     "source": "truecar",
-     "url": "https://www.truecar.com/used-cars-for-sale/listing/5YJ3E1EB0NF108190/",
-     "price": 24498
-    }
-   ],
-   "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18",
-   "price_history": [
-    [
-     "2026-12-18",
-     23999
-    ]
-   ],
-   "price_change": 0,
-   "gone": false,
-   "flags": [
-    "no-basic-warranty"
-   ]
-  },
-  {
    "vin": "5YJ3E1EAXNF131628",
    "source": "truecar",
    "url": "https://www.truecar.com/used-cars-for-sale/listing/5YJ3E1EAXNF131628/",
@@ -4689,7 +4751,7 @@
    "accidents": 1,
    "owners": 1,
    "clean_title": true,
-   "deal": "GOOD",
+   "deal": "HIGH",
    "image": "https://listings-prod.tcimg.net/listings/48120/28/16/5YJ3E1EAXNF131628/001_2026120121.jpg",
    "search": "2021-2023 Tesla Model 3",
    "juniper": null,
@@ -5002,7 +5064,7 @@
    "accidents": null,
    "owners": null,
    "clean_title": null,
-   "image": "https://cdnblob.fastly.carvana.io/3007069079/post-large/normalized/zoomcrop/3007069079-edc-02.jpg?v=2026.12.18_4.55.20",
+   "image": "https://cdnblob.fastly.carvana.io/3007069079/post-large/normalized/zoomcrop/3007069079-edc-02.jpg?v=2026.12.18_10.59.12",
    "search": "2021-2023 Tesla Model 3",
    "juniper": null,
    "sources": [
@@ -5014,6 +5076,45 @@
    "price_history": [
     [
      "2026-12-15",
+     24590
+    ]
+   ],
+   "price_change": 0,
+   "gone": false,
+   "flags": [
+    "no-basic-warranty"
+   ]
+  },
+  {
+   "vin": "5YJ3E1EA1PF457496",
+   "source": "carvana",
+   "url": "https://www.carvana.com/vehicle/4946560",
+   "year": 2023,
+   "make": "Tesla",
+   "model": "Model 3",
+   "trim": "Standard",
+   "price": 24590,
+   "miles": 91491,
+   "color": "Black",
+   "dealer": "Carvana",
+   "where": "Delivered by Carvana",
+   "state": null,
+   "distance": null,
+   "accidents": null,
+   "owners": null,
+   "clean_title": null,
+   "image": "https://cdnblob.fastly.carvana.io/3007141553/post-large/normalized/zoomcrop/3007141553-edc-02.jpg?v=2026.12.18_10.59.12",
+   "search": "2021-2023 Tesla Model 3",
+   "juniper": null,
+   "sources": [
+    "carvana"
+   ],
+   "also": [],
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "price_history": [
+    [
+     "2026-12-18",
      24590
     ]
    ],
@@ -5041,7 +5142,7 @@
    "accidents": null,
    "owners": null,
    "clean_title": null,
-   "image": "https://cdnblob.fastly.carvana.io/3006890780/post-large/normalized/zoomcrop/3006890780-edc-02.jpg?v=2026.12.18_4.55.49",
+   "image": "https://cdnblob.fastly.carvana.io/3006890780/post-large/normalized/zoomcrop/3006890780-edc-02.jpg?v=2026.12.18_10.59.40",
    "search": "2017-2023 Tesla Model S",
    "juniper": null,
    "sources": [
@@ -5262,7 +5363,7 @@
    "accidents": 1,
    "owners": 1,
    "clean_title": true,
-   "deal": null,
+   "deal": "FAIR",
    "image": "https://listings-prod.tcimg.net/listings/220075/18/45/5YJ3E1EA5PF704518/001_2026120821.jpg",
    "search": "2021-2023 Tesla Model 3",
    "juniper": null,
@@ -5775,67 +5876,6 @@
    ]
   },
   {
-   "vin": "5YJ3E1EA0PF501908",
-   "source": "truecar",
-   "url": "https://www.truecar.com/used-cars-for-sale/listing/5YJ3E1EA0PF501908/",
-   "year": 2023,
-   "make": "Tesla",
-   "model": "Model 3",
-   "trim": "RWD",
-   "drive": "RWD",
-   "price": 24999,
-   "miles": 48409,
-   "color": "Pearl White Multi-Coat",
-   "dealer": "CarVision of Trooper",
-   "where": "Trooper, PA",
-   "state": "PA",
-   "distance": 70,
-   "listed": "2026-11-18",
-   "accidents": 1,
-   "owners": 2,
-   "clean_title": true,
-   "deal": "GOOD",
-   "image": "https://listings-prod.tcimg.net/listings/48120/08/19/5YJ3E1EA0PF501908/001_2026111810.jpg",
-   "search": "2021-2023 Tesla Model 3",
-   "juniper": null,
-   "deal_by": "CarGurus",
-   "cg_value": 25403,
-   "sources": [
-    "truecar",
-    "kbb",
-    "cargurus"
-   ],
-   "also": [
-    {
-     "source": "kbb",
-     "url": "https://www.kbb.com/cars-for-sale/vehicle/796508629",
-     "price": 24999
-    },
-    {
-     "source": "cargurus",
-     "url": "https://www.cargurus.com/details/464547603",
-     "price": 24999
-    }
-   ],
-   "first_seen": "2026-11-20",
-   "last_seen": "2026-12-18",
-   "price_history": [
-    [
-     "2026-11-20",
-     25799
-    ],
-    [
-     "2026-11-29",
-     24999
-    ]
-   ],
-   "price_change": -800,
-   "gone": false,
-   "flags": [
-    "accident"
-   ]
-  },
-  {
    "vin": "5YJ3E1EA8PF657937",
    "source": "truecar",
    "url": "https://www.truecar.com/used-cars-for-sale/listing/5YJ3E1EA8PF657937/",
@@ -5855,7 +5895,7 @@
    "accidents": 1,
    "owners": 1,
    "clean_title": true,
-   "deal": null,
+   "deal": "HIGH",
    "image": "https://listings-prod.tcimg.net/listings/220075/37/79/5YJ3E1EA8PF657937/001_2026112709.jpg",
    "search": "2021-2023 Tesla Model 3",
    "juniper": null,
@@ -5899,6 +5939,106 @@
    "flags": [
     "accident"
    ]
+  },
+  {
+   "vin": "5YJ3E1EA0PF501908",
+   "source": "truecar",
+   "url": "https://www.truecar.com/used-cars-for-sale/listing/5YJ3E1EA0PF501908/",
+   "year": 2023,
+   "make": "Tesla",
+   "model": "Model 3",
+   "trim": "RWD",
+   "drive": "RWD",
+   "price": 24999,
+   "miles": 48409,
+   "color": "Pearl White Multi-Coat",
+   "dealer": "CarVision of Trooper",
+   "where": "Trooper, PA",
+   "state": "PA",
+   "distance": 70,
+   "listed": "2026-11-18",
+   "accidents": 1,
+   "owners": 2,
+   "clean_title": true,
+   "deal": "GREAT",
+   "image": "https://listings-prod.tcimg.net/listings/48120/08/19/5YJ3E1EA0PF501908/001_2026111810.jpg",
+   "search": "2021-2023 Tesla Model 3",
+   "juniper": null,
+   "deal_by": "CarGurus",
+   "cg_value": 25403,
+   "sources": [
+    "truecar",
+    "kbb",
+    "cargurus"
+   ],
+   "also": [
+    {
+     "source": "kbb",
+     "url": "https://www.kbb.com/cars-for-sale/vehicle/796508629",
+     "price": 24999
+    },
+    {
+     "source": "cargurus",
+     "url": "https://www.cargurus.com/details/464547603",
+     "price": 24999
+    }
+   ],
+   "first_seen": "2026-11-20",
+   "last_seen": "2026-12-18",
+   "price_history": [
+    [
+     "2026-11-20",
+     25799
+    ],
+    [
+     "2026-11-29",
+     24999
+    ]
+   ],
+   "price_change": -800,
+   "gone": false,
+   "flags": [
+    "accident"
+   ]
+  },
+  {
+   "vin": "5YJ3E1EA1PF479692",
+   "source": "kbb",
+   "url": "https://www.kbb.com/cars-for-sale/vehicle/798942616",
+   "year": 2023,
+   "make": "Tesla",
+   "model": "Model 3",
+   "trim": "Standard Range",
+   "drive": "RWD",
+   "price": 24999,
+   "miles": 24310,
+   "color": "Black",
+   "dealer": "CarVision of Maple Shade",
+   "where": "Maple Shade, NJ",
+   "state": "NJ",
+   "distance": 64,
+   "accidents": null,
+   "owners": null,
+   "clean_title": null,
+   "kbb_fair": null,
+   "image": "https://images.autotrader.com/hn/c/03cb4452dafd44f887b1e12c4096f92b.jpg",
+   "search": "2021-2023 Tesla Model 3",
+   "juniper": null,
+   "sources": [
+    "kbb"
+   ],
+   "also": [],
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "price_history": [
+    [
+     "2026-12-18",
+     24999
+    ]
+   ],
+   "price_change": 0,
+   "gone": false,
+   "flags": []
   },
   {
    "vin": "5YJSA1E24HF194602",
@@ -6008,77 +6148,6 @@
    "gone": false,
    "flags": [
     "no-basic-warranty"
-   ]
-  },
-  {
-   "vin": "5YJ3E1EA6NF316954",
-   "source": "cargurus",
-   "url": "https://www.cargurus.com/details/462944342",
-   "year": 2022,
-   "make": "Tesla",
-   "model": "Model 3",
-   "trim": "RWD",
-   "drive": "REAR_WHEEL_DRIVE",
-   "price": 25225,
-   "miles": 34746,
-   "color": "White",
-   "dealer": "SR Auto Group",
-   "where": "Bayside, NY",
-   "state": "NY",
-   "distance": 26,
-   "accidents": 1,
-   "owners": null,
-   "clean_title": true,
-   "deal": "GOOD",
-   "deal_by": "CarGurus",
-   "cg_value": 25700,
-   "image": "https://static.cargurus.com/images/forsale/2026/11/18/01/03/2022_tesla_model_3-pic-1328365277996501678-1024x768.jpeg",
-   "search": "2021-2023 Tesla Model 3",
-   "juniper": null,
-   "kbb_fair": 26470,
-   "sources": [
-    "cargurus",
-    "kbb"
-   ],
-   "also": [
-    {
-     "source": "kbb",
-     "url": "https://www.kbb.com/cars-for-sale/vehicle/796288613",
-     "price": 25765
-    }
-   ],
-   "first_seen": "2026-11-20",
-   "last_seen": "2026-12-18",
-   "price_history": [
-    [
-     "2026-11-20",
-     27075
-    ],
-    [
-     "2026-12-04",
-     25600
-    ],
-    [
-     "2026-12-04",
-     25775
-    ],
-    [
-     "2026-12-14",
-     25415
-    ],
-    [
-     "2026-12-15",
-     25765
-    ],
-    [
-     "2026-12-18",
-     25225
-    ]
-   ],
-   "price_change": -1850,
-   "gone": false,
-   "flags": [
-    "accident"
    ]
   },
   {
@@ -6292,7 +6361,7 @@
    "accidents": 0,
    "owners": 1,
    "clean_title": true,
-   "deal": "GOOD",
+   "deal": "GREAT",
    "image": "https://listings-prod.tcimg.net/listings/48120/72/07/5YJ3E1EA0PF580772/001_2026111721.jpg",
    "search": "2021-2023 Tesla Model 3",
    "juniper": null,
@@ -6387,6 +6456,81 @@
    ]
   },
   {
+   "vin": "5YJ3E1EA6NF316954",
+   "source": "kbb",
+   "url": "https://www.kbb.com/cars-for-sale/vehicle/796288613",
+   "year": 2022,
+   "make": "Tesla",
+   "model": "Model 3",
+   "trim": "RWD",
+   "drive": "RWD",
+   "price": 25765,
+   "miles": 34746,
+   "color": "White",
+   "dealer": "SR Auto Group",
+   "where": "Bayside, NY",
+   "state": "NY",
+   "distance": 26,
+   "accidents": 1,
+   "owners": null,
+   "clean_title": true,
+   "kbb_fair": 26470,
+   "image": "https://images.autotrader.com/hn/c/9df04010d8f241b78ed3f319c926befc.jpg",
+   "search": "2021-2023 Tesla Model 3",
+   "juniper": null,
+   "deal": "FAIR",
+   "deal_by": "CarGurus",
+   "cg_value": 25700,
+   "sources": [
+    "kbb",
+    "cargurus"
+   ],
+   "also": [
+    {
+     "source": "cargurus",
+     "url": "https://www.cargurus.com/details/462944342",
+     "price": 25765
+    }
+   ],
+   "first_seen": "2026-11-20",
+   "last_seen": "2026-12-18",
+   "price_history": [
+    [
+     "2026-11-20",
+     27075
+    ],
+    [
+     "2026-12-04",
+     25600
+    ],
+    [
+     "2026-12-04",
+     25775
+    ],
+    [
+     "2026-12-14",
+     25415
+    ],
+    [
+     "2026-12-15",
+     25765
+    ],
+    [
+     "2026-12-18",
+     25225
+    ],
+    [
+     "2026-12-18",
+     25765
+    ]
+   ],
+   "price_change": -1310,
+   "gone": false,
+   "flags": [
+    "accident"
+   ]
+  },
+  {
    "vin": "5YJ3E1EB5NF250843",
    "source": "kbb",
    "url": "https://www.kbb.com/cars-for-sale/vehicle/797939213",
@@ -6462,49 +6606,6 @@
     [
      "2026-11-20",
      25888
-    ]
-   ],
-   "price_change": 0,
-   "gone": false,
-   "flags": [
-    "no-basic-warranty"
-   ]
-  },
-  {
-   "vin": "5YJ3E1EB9PF390624",
-   "source": "cargurus",
-   "url": "https://www.cargurus.com/details/415163646",
-   "year": 2023,
-   "make": "Tesla",
-   "model": "Model 3",
-   "trim": "Long Range AWD",
-   "drive": "ALL_WHEEL_DRIVE",
-   "price": 25898,
-   "miles": 54063,
-   "color": "Midnight Silver Metallic",
-   "dealer": "Springfield Luxury Automall",
-   "where": "Springfield, NJ",
-   "state": "NJ",
-   "distance": 3,
-   "accidents": null,
-   "owners": null,
-   "clean_title": null,
-   "deal": "EXCELLENT",
-   "deal_by": "CarGurus",
-   "cg_value": 28443,
-   "image": "https://static.cargurus.com/images/forsale/2026/10/27/06/40/2023_tesla_model_3-pic-6315265452808886445-1024x768.jpeg",
-   "search": "2021-2023 Tesla Model 3",
-   "juniper": null,
-   "sources": [
-    "cargurus"
-   ],
-   "also": [],
-   "first_seen": "2026-11-26",
-   "last_seen": "2026-12-18",
-   "price_history": [
-    [
-     "2026-11-26",
-     25898
     ]
    ],
    "price_change": 0,
@@ -6649,7 +6750,7 @@
    "accidents": null,
    "owners": null,
    "clean_title": null,
-   "image": "https://cdnblob.fastly.carvana.io/3006943104/post-large/normalized/zoomcrop/3006943104-edc-02.jpg?v=2026.12.18_4.55.49",
+   "image": "https://cdnblob.fastly.carvana.io/3006943104/post-large/normalized/zoomcrop/3006943104-edc-02.jpg?v=2026.12.18_10.59.40",
    "search": "2017-2023 Tesla Model S",
    "juniper": null,
    "sources": [
@@ -6688,7 +6789,7 @@
    "accidents": null,
    "owners": null,
    "clean_title": null,
-   "image": "https://cdnblob.fastly.carvana.io/3006991954/post-large/normalized/zoomcrop/3006991954-edc-02.jpg?v=2026.12.18_4.55.49",
+   "image": "https://cdnblob.fastly.carvana.io/3006991954/post-large/normalized/zoomcrop/3006991954-edc-02.jpg?v=2026.12.18_10.59.40",
    "search": "2017-2023 Tesla Model S",
    "juniper": null,
    "sources": [
@@ -6851,6 +6952,7 @@
    "juniper": null,
    "deal_by": "CarGurus",
    "listed": "2026-12-08",
+   "deal": "HIGH",
    "sources": [
     "kbb",
     "cargurus",
@@ -6945,7 +7047,7 @@
    "accidents": 0,
    "owners": 1,
    "clean_title": false,
-   "deal": null,
+   "deal": "HIGH",
    "image": "https://listings-prod.tcimg.net/listings/48120/90/31/5YJ3E1EA2PF613190/001_2026120310.jpg",
    "search": "2021-2023 Tesla Model 3",
    "juniper": null,
@@ -7006,7 +7108,7 @@
    "accidents": 0,
    "owners": 1,
    "clean_title": null,
-   "deal": null,
+   "deal": "GREAT",
    "image": "https://listings-prod.tcimg.net/listings/220075/62/39/5YJ3E1EA7PF543962/001_2026112421.jpg",
    "search": "2021-2023 Tesla Model 3",
    "juniper": null,
@@ -7049,6 +7151,73 @@
    ]
   },
   {
+   "vin": "5YJ3E1EA6PF663963",
+   "source": "truecar",
+   "url": "https://www.truecar.com/used-cars-for-sale/listing/5YJ3E1EA6PF663963/",
+   "year": 2023,
+   "make": "Tesla",
+   "model": "Model 3",
+   "trim": "RWD",
+   "drive": "RWD",
+   "price": 25999,
+   "miles": 39535,
+   "color": "Gray",
+   "dealer": "CarVision of Trooper",
+   "where": "Trooper, PA",
+   "state": "PA",
+   "distance": 70,
+   "listed": "2026-12-05",
+   "accidents": 1,
+   "owners": 1,
+   "clean_title": true,
+   "deal": "HIGH",
+   "image": "https://listings-prod.tcimg.net/listings/48120/63/39/5YJ3E1EA6PF663963/001_2026120504.jpg",
+   "search": "2021-2023 Tesla Model 3",
+   "juniper": null,
+   "kbb_fair": 26910,
+   "deal_by": "CarGurus",
+   "sources": [
+    "truecar",
+    "kbb",
+    "cargurus",
+    "cars.com"
+   ],
+   "also": [
+    {
+     "source": "kbb",
+     "url": "https://www.kbb.com/cars-for-sale/vehicle/797795844",
+     "price": 25999
+    },
+    {
+     "source": "cargurus",
+     "url": "https://www.cargurus.com/details/465990910",
+     "price": 25999
+    },
+    {
+     "source": "cars.com",
+     "url": "https://www.cars.com/vehicledetail/7fe0843d-ef8b-4a1b-8ee5-adb17bf79b95/",
+     "price": 25999
+    }
+   ],
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-18",
+   "price_history": [
+    [
+     "2026-12-04",
+     26798
+    ],
+    [
+     "2026-12-11",
+     25999
+    ]
+   ],
+   "price_change": -799,
+   "gone": false,
+   "flags": [
+    "accident"
+   ]
+  },
+  {
    "vin": "5YJ3E1EAXPF553403",
    "source": "truecar",
    "url": "https://www.truecar.com/used-cars-for-sale/listing/5YJ3E1EAXPF553403/",
@@ -7068,7 +7237,7 @@
    "accidents": 2,
    "owners": 1,
    "clean_title": true,
-   "deal": null,
+   "deal": "HIGH",
    "image": "https://listings-prod.tcimg.net/listings/48120/03/34/5YJ3E1EAXPF553403/001_2026111904.jpg",
    "search": "2021-2023 Tesla Model 3",
    "juniper": null,
@@ -7109,67 +7278,6 @@
    ]
   },
   {
-   "vin": "5YJ3E1EA6PF663963",
-   "source": "truecar",
-   "url": "https://www.truecar.com/used-cars-for-sale/listing/5YJ3E1EA6PF663963/",
-   "year": 2023,
-   "make": "Tesla",
-   "model": "Model 3",
-   "trim": "RWD",
-   "drive": "RWD",
-   "price": 25999,
-   "miles": 39535,
-   "color": "Gray",
-   "dealer": "CarVision of Trooper",
-   "where": "Trooper, PA",
-   "state": "PA",
-   "distance": 70,
-   "listed": "2026-12-05",
-   "accidents": 1,
-   "owners": 1,
-   "clean_title": true,
-   "deal": null,
-   "image": "https://listings-prod.tcimg.net/listings/48120/63/39/5YJ3E1EA6PF663963/001_2026120504.jpg",
-   "search": "2021-2023 Tesla Model 3",
-   "juniper": null,
-   "kbb_fair": 26910,
-   "deal_by": "CarGurus",
-   "sources": [
-    "truecar",
-    "kbb",
-    "cargurus"
-   ],
-   "also": [
-    {
-     "source": "kbb",
-     "url": "https://www.kbb.com/cars-for-sale/vehicle/797795844",
-     "price": 25999
-    },
-    {
-     "source": "cargurus",
-     "url": "https://www.cargurus.com/details/465990910",
-     "price": 25999
-    }
-   ],
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-18",
-   "price_history": [
-    [
-     "2026-12-04",
-     26798
-    ],
-    [
-     "2026-12-11",
-     25999
-    ]
-   ],
-   "price_change": -799,
-   "gone": false,
-   "flags": [
-    "accident"
-   ]
-  },
-  {
    "vin": "5YJ3E1ECXMF070541",
    "source": "truecar",
    "url": "https://www.truecar.com/used-cars-for-sale/listing/5YJ3E1ECXMF070541/",
@@ -7189,7 +7297,7 @@
    "accidents": 1,
    "owners": 1,
    "clean_title": null,
-   "deal": null,
+   "deal": "EXCELLENT",
    "image": "https://listings-prod.tcimg.net/listings/220075/41/05/5YJ3E1ECXMF070541/001_2026112021.jpg",
    "search": "2021-2023 Tesla Model 3",
    "juniper": null,
@@ -7429,7 +7537,7 @@
    "deal": "HIGH",
    "deal_by": "CarGurus",
    "cg_value": 25104,
-   "image": "https://static.cargurus.com/images/forsale/2026/12/17/15/20/2022_tesla_model_3-pic-3471039360990339325-1024x768.jpeg",
+   "image": "https://static.cargurus.com/images/forsale/2026/12/18/05/07/2022_tesla_model_3-pic-3979000876843328227-1024x768.jpeg",
    "search": "2021-2023 Tesla Model 3",
    "juniper": null,
    "sources": [
@@ -7527,7 +7635,7 @@
    "accidents": 1,
    "owners": 1,
    "clean_title": true,
-   "deal": "GOOD",
+   "deal": "GREAT",
    "image": "https://listings-prod.tcimg.net/listings/220075/49/98/5YJ3E1EA6PF509849/001_2026111206.jpg",
    "search": "2021-2023 Tesla Model 3",
    "juniper": null,
@@ -7823,7 +7931,7 @@
    "accidents": 2,
    "owners": 1,
    "clean_title": true,
-   "deal": "GOOD",
+   "deal": "GREAT",
    "image": "https://listings-prod.tcimg.net/listings/5561/45/01/5YJ3E1EA0PF570145/001_2026121708.jpg",
    "search": "2021-2023 Tesla Model 3",
    "juniper": null,
@@ -7881,7 +7989,7 @@
    "accidents": 0,
    "owners": 1,
    "clean_title": false,
-   "deal": null,
+   "deal": "HIGH",
    "image": "https://listings-prod.tcimg.net/listings/48120/50/94/5YJ3E1EA4PF469450/001_2026112208.jpg",
    "search": "2021-2023 Tesla Model 3",
    "juniper": null,
@@ -7941,7 +8049,7 @@
    "accidents": 0,
    "owners": 1,
    "clean_title": null,
-   "deal": null,
+   "deal": "EXCELLENT",
    "image": "https://listings-prod.tcimg.net/listings/48120/99/04/5YJ3E1EA2PF640499/001_2026112708.jpg",
    "search": "2021-2023 Tesla Model 3",
    "juniper": null,
@@ -8002,7 +8110,7 @@
    "accidents": 1,
    "owners": 1,
    "clean_title": false,
-   "deal": null,
+   "deal": "HIGH",
    "image": "https://listings-prod.tcimg.net/listings/48120/57/41/5YJ3E1EB3NF194157/001_2026112108.jpg",
    "search": "2021-2023 Tesla Model 3",
    "juniper": null,
@@ -8417,6 +8525,7 @@
    "juniper": null,
    "deal_by": "CarGurus",
    "listed": "2026-12-05",
+   "deal": "FAIR",
    "sources": [
     "kbb",
     "cargurus",
@@ -8636,7 +8745,7 @@
    "accidents": null,
    "owners": null,
    "clean_title": null,
-   "image": "https://cdnblob.fastly.carvana.io/3007185104/post-large/normalized/zoomcrop/3007185104-edc-02.jpg?v=2026.12.18_4.55.49",
+   "image": "https://cdnblob.fastly.carvana.io/3007185104/post-large/normalized/zoomcrop/3007185104-edc-02.jpg?v=2026.12.18_10.59.40",
    "search": "2017-2023 Tesla Model S",
    "juniper": null,
    "sources": [
@@ -8675,7 +8784,7 @@
    "accidents": null,
    "owners": null,
    "clean_title": null,
-   "image": "https://cdnblob.fastly.carvana.io/3007192969/post-large/normalized/zoomcrop/3007192969-edc-02.jpg?v=2026.12.18_4.55.49",
+   "image": "https://cdnblob.fastly.carvana.io/3007192969/post-large/normalized/zoomcrop/3007192969-edc-02.jpg?v=2026.12.18_10.59.40",
    "search": "2017-2023 Tesla Model S",
    "juniper": null,
    "sources": [
@@ -8712,7 +8821,7 @@
    "accidents": null,
    "owners": null,
    "clean_title": null,
-   "image": "https://cdnblob.fastly.carvana.io/3006898004/post-large/normalized/zoomcrop/3006898004-edc-02.jpg?v=2026.12.18_4.55.49",
+   "image": "https://cdnblob.fastly.carvana.io/3006898004/post-large/normalized/zoomcrop/3006898004-edc-02.jpg?v=2026.12.18_10.59.40",
    "search": "2017-2023 Tesla Model S",
    "juniper": null,
    "sources": [
@@ -9125,7 +9234,7 @@
    "accidents": null,
    "owners": null,
    "clean_title": null,
-   "image": "https://cdnblob.fastly.carvana.io/3007040691/post-large/normalized/zoomcrop/3007040691-edc-02.jpg?v=2026.12.18_4.55.49",
+   "image": "https://cdnblob.fastly.carvana.io/3007040691/post-large/normalized/zoomcrop/3007040691-edc-02.jpg?v=2026.12.18_10.59.40",
    "search": "2017-2023 Tesla Model S",
    "juniper": null,
    "sources": [
@@ -9223,6 +9332,7 @@
     "kbb",
     "cargurus",
     "truecar",
+    "cars.com",
     "cars.com"
    ],
    "also": [
@@ -9234,6 +9344,11 @@
     {
      "source": "truecar",
      "url": "https://www.truecar.com/used-cars-for-sale/listing/5YJSA1E24KF306046/",
+     "price": 29588
+    },
+    {
+     "source": "cars.com",
+     "url": "https://www.cars.com/vehicledetail/ececc001-14fa-43ad-aafc-ac701c425a84/",
      "price": 29588
     },
     {
@@ -9482,16 +9597,22 @@
    "juniper": null,
    "deal": "FAIR",
    "deal_by": "CarGurus",
-   "cg_value": 29069,
+   "cg_value": 29078,
    "sources": [
     "kbb",
-    "cargurus"
+    "cargurus",
+    "cars.com"
    ],
    "also": [
     {
      "source": "cargurus",
      "url": "https://www.cargurus.com/details/466865475",
      "price": 28900
+    },
+    {
+     "source": "cars.com",
+     "url": "https://www.cars.com/vehicledetail/af26cf61-e771-4346-83f1-92d62d3d3912/",
+     "price": 29820
     }
    ],
    "first_seen": "2026-12-18",
@@ -9969,7 +10090,7 @@
    "accidents": null,
    "owners": null,
    "clean_title": null,
-   "image": "https://cdnblob.fastly.carvana.io/3007194436/post-large/normalized/zoomcrop/3007194436-edc-02.jpg?v=2026.12.18_4.55.49",
+   "image": "https://cdnblob.fastly.carvana.io/3007194436/post-large/normalized/zoomcrop/3007194436-edc-02.jpg?v=2026.12.18_10.59.40",
    "search": "2017-2023 Tesla Model S",
    "juniper": null,
    "sources": [
@@ -10008,7 +10129,7 @@
    "accidents": null,
    "owners": null,
    "clean_title": null,
-   "image": "https://cdnblob.fastly.carvana.io/3006987042/post-large/normalized/zoomcrop/3006987042-edc-02.jpg?v=2026.12.18_4.55.49",
+   "image": "https://cdnblob.fastly.carvana.io/3006987042/post-large/normalized/zoomcrop/3006987042-edc-02.jpg?v=2026.12.18_10.59.40",
    "search": "2017-2023 Tesla Model S",
    "juniper": null,
    "sources": [
@@ -10032,55 +10153,6 @@
    "flags": [
     "no-basic-warranty"
    ]
-  },
-  {
-   "vin": "5YJ3E1EA4PF663086",
-   "source": "kbb",
-   "url": "https://www.kbb.com/cars-for-sale/vehicle/797908478",
-   "year": 2023,
-   "make": "Tesla",
-   "model": "Model 3",
-   "trim": "Standard Range",
-   "drive": "RWD",
-   "price": 29995,
-   "miles": 26982,
-   "color": "Black",
-   "dealer": "i.g. Burton Chrysler Dodge Jeep Ram FIAT of Milford",
-   "where": "Milford, DE",
-   "state": "DE",
-   "distance": 136,
-   "accidents": 0,
-   "owners": null,
-   "clean_title": true,
-   "kbb_fair": 29210,
-   "image": "https://images.autotrader.com/hn/c/c0b3c1d536db4ac48b1f4a37ac5325f2.jpg",
-   "search": "2021-2023 Tesla Model 3",
-   "juniper": null,
-   "deal": "FAIR",
-   "deal_by": "CarGurus",
-   "cg_value": 30713,
-   "sources": [
-    "kbb",
-    "cargurus"
-   ],
-   "also": [
-    {
-     "source": "cargurus",
-     "url": "https://www.cargurus.com/details/466103222",
-     "price": 29995
-    }
-   ],
-   "first_seen": "2026-12-09",
-   "last_seen": "2026-12-18",
-   "price_history": [
-    [
-     "2026-12-09",
-     29995
-    ]
-   ],
-   "price_change": 0,
-   "gone": false,
-   "flags": []
   },
   {
    "vin": "5YJ3E1EB7PF689092",
@@ -10116,6 +10188,47 @@
    "price_history": [
     [
      "2026-11-20",
+     29995
+    ]
+   ],
+   "price_change": 0,
+   "gone": false,
+   "flags": []
+  },
+  {
+   "vin": "5YJ3E1EA4PF663086",
+   "source": "cargurus",
+   "url": "https://www.cargurus.com/details/466103222",
+   "year": 2023,
+   "make": "Tesla",
+   "model": "Model 3",
+   "trim": "RWD",
+   "drive": "REAR_WHEEL_DRIVE",
+   "price": 29995,
+   "miles": 26982,
+   "color": "Black",
+   "dealer": "i.g. Burton Chrysler Dodge Jeep Ram FIAT of Milford",
+   "where": "Milford, DE",
+   "state": "DE",
+   "distance": 135,
+   "accidents": null,
+   "owners": null,
+   "clean_title": null,
+   "deal": "FAIR",
+   "deal_by": "CarGurus",
+   "cg_value": 30654,
+   "image": "https://static.cargurus.com/images/forsale/2026/12/11/06/49/2023_tesla_model_3-pic-2124346326999032428-1024x768.jpeg",
+   "search": "2021-2023 Tesla Model 3",
+   "juniper": null,
+   "sources": [
+    "cargurus"
+   ],
+   "also": [],
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-18",
+   "price_history": [
+    [
+     "2026-12-09",
      29995
     ]
    ],
@@ -10186,7 +10299,7 @@
    "deal": "GOOD",
    "deal_by": "CarGurus",
    "cg_value": 32314,
-   "image": null,
+   "image": "https://assets.cai-media-management.com/resize/1024x1024/common-vehicle-media/d3c6d509-17e4-4fff-9a03-2c8111a7dd3c.jpg",
    "search": "2021-2023 Tesla Model 3",
    "juniper": null,
    "sources": [
@@ -10225,7 +10338,7 @@
    "accidents": 0,
    "owners": 2,
    "clean_title": true,
-   "deal": null,
+   "deal": "GREAT",
    "image": "https://listings-prod.tcimg.net/listings/20000/38/02/5YJ3E1EB2MF980238/001_2026121004.jpg",
    "search": "2021-2023 Tesla Model 3",
    "juniper": null,
@@ -10265,7 +10378,7 @@
    "accidents": 0,
    "owners": 1,
    "clean_title": true,
-   "deal": null,
+   "deal": "HIGH",
    "image": "https://listings-prod.tcimg.net/listings/349407/39/23/5YJ3E1EAXMF062339/001_2026121104.jpg",
    "search": "2021-2023 Tesla Model 3",
    "juniper": null,
@@ -10385,7 +10498,7 @@
    "accidents": null,
    "owners": null,
    "clean_title": null,
-   "image": "https://cdnblob.fastly.carvana.io/3006897935/post-large/normalized/zoomcrop/3006897935-edc-02.jpg?v=2026.12.18_4.55.49",
+   "image": "https://cdnblob.fastly.carvana.io/3006897935/post-large/normalized/zoomcrop/3006897935-edc-02.jpg?v=2026.12.18_10.59.40",
    "search": "2017-2023 Tesla Model S",
    "juniper": null,
    "sources": [
@@ -10428,7 +10541,7 @@
    "accidents": null,
    "owners": null,
    "clean_title": null,
-   "image": "https://cdnblob.fastly.carvana.io/3007250102/post-large/normalized/zoomcrop/3007250102-edc-02.jpg?v=2026.12.18_4.55.49",
+   "image": "https://cdnblob.fastly.carvana.io/3007250102/post-large/normalized/zoomcrop/3007250102-edc-02.jpg?v=2026.12.18_10.59.40",
    "search": "2017-2023 Tesla Model S",
    "juniper": null,
    "sources": [
@@ -10536,7 +10649,7 @@
    "accidents": null,
    "owners": null,
    "clean_title": null,
-   "image": "https://cdnblob.fastly.carvana.io/3007190865/post-large/normalized/zoomcrop/3007190865-edc-02.jpg?v=2026.12.18_4.55.49",
+   "image": "https://cdnblob.fastly.carvana.io/3007190865/post-large/normalized/zoomcrop/3007190865-edc-02.jpg?v=2026.12.18_10.59.40",
    "search": "2017-2023 Tesla Model S",
    "juniper": null,
    "sources": [
@@ -10884,7 +10997,7 @@
    "accidents": null,
    "owners": null,
    "clean_title": null,
-   "image": "https://cdnblob.fastly.carvana.io/3007117305/post-large/normalized/zoomcrop/3007117305-edc-02.jpg?v=2026.12.18_4.55.49",
+   "image": "https://cdnblob.fastly.carvana.io/3007117305/post-large/normalized/zoomcrop/3007117305-edc-02.jpg?v=2026.12.18_10.59.40",
    "search": "2017-2023 Tesla Model S",
    "juniper": null,
    "sources": [
@@ -11062,6 +11175,46 @@
    "flags": []
   },
   {
+   "vin": "5YJSA1E20LF411118",
+   "source": "cars.com",
+   "url": "https://www.cars.com/vehicledetail/64ab2615-d200-4814-b6fb-636b6ad5b3a7/",
+   "year": 2020,
+   "make": "Tesla",
+   "model": "Model S",
+   "trim": "Long Range Plus",
+   "drive": "All-wheel Drive",
+   "price": 33337,
+   "miles": 75613,
+   "color": "Blue",
+   "dealer": "Ira Acura Westwood",
+   "where": "Westwood, MA",
+   "state": "MA",
+   "distance": null,
+   "accidents": null,
+   "owners": null,
+   "clean_title": null,
+   "image": "https://platform.cstatic-images.com/in/v2/0f604395-1908-4e1c-94b1-43f084a2111e/f6f2a7e5-c7fb-4124-bddb-8dd702a6adde/nwScOP00uHg8GRhhOXLSRvbCll4.jpg",
+   "search": "2017-2023 Tesla Model S",
+   "juniper": null,
+   "sources": [
+    "cars.com"
+   ],
+   "also": [],
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "price_history": [
+    [
+     "2026-12-18",
+     33337
+    ]
+   ],
+   "price_change": 0,
+   "gone": false,
+   "flags": [
+    "no-basic-warranty"
+   ]
+  },
+  {
    "vin": "5YJSA1E23LF412845",
    "source": "kbb",
    "url": "https://www.kbb.com/cars-for-sale/vehicle/798107904",
@@ -11143,7 +11296,7 @@
    "accidents": null,
    "owners": null,
    "clean_title": null,
-   "image": "https://cdnblob.fastly.carvana.io/3007138322/post-large/normalized/zoomcrop/3007138322-edc-02.jpg?v=2026.12.18_4.55.49",
+   "image": "https://cdnblob.fastly.carvana.io/3007138322/post-large/normalized/zoomcrop/3007138322-edc-02.jpg?v=2026.12.18_10.59.40",
    "search": "2017-2023 Tesla Model S",
    "juniper": null,
    "sources": [
@@ -11182,7 +11335,7 @@
    "accidents": 0,
    "owners": 1,
    "clean_title": false,
-   "deal": null,
+   "deal": "HIGH",
    "image": "https://listings-prod.tcimg.net/listings/220075/57/83/5YJ3E1EA2RF728357/001_2026111112.jpg",
    "search": "2024-2026 Tesla Model 3",
    "juniper": null,
@@ -11726,6 +11879,45 @@
    "flags": []
   },
   {
+   "vin": "5YJSA1E26LF414847",
+   "source": "carvana",
+   "url": "https://www.carvana.com/vehicle/4827935",
+   "year": 2020,
+   "make": "Tesla",
+   "model": "Model S",
+   "trim": "Long Range Plus",
+   "price": 35590,
+   "miles": 53345,
+   "color": "Black",
+   "dealer": "Carvana",
+   "where": "Delivered by Carvana",
+   "state": null,
+   "distance": null,
+   "accidents": null,
+   "owners": null,
+   "clean_title": null,
+   "image": "https://cdnblob.fastly.carvana.io/3006837304/post-large/normalized/zoomcrop/3006837304-edc-02.jpg?v=2026.12.18_10.59.40",
+   "search": "2017-2023 Tesla Model S",
+   "juniper": null,
+   "sources": [
+    "carvana"
+   ],
+   "also": [],
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "price_history": [
+    [
+     "2026-12-18",
+     35590
+    ]
+   ],
+   "price_change": 0,
+   "gone": false,
+   "flags": [
+    "no-basic-warranty"
+   ]
+  },
+  {
    "vin": "5YJSA1E22LF370541",
    "source": "carvana",
    "url": "https://www.carvana.com/vehicle/4961445",
@@ -11743,7 +11935,7 @@
    "accidents": null,
    "owners": null,
    "clean_title": null,
-   "image": "https://cdnblob.fastly.carvana.io/3007165080/post-large/normalized/zoomcrop/3007165080-edc-02.jpg?v=2026.12.18_4.55.49",
+   "image": "https://cdnblob.fastly.carvana.io/3007165080/post-large/normalized/zoomcrop/3007165080-edc-02.jpg?v=2026.12.18_10.59.40",
    "search": "2017-2023 Tesla Model S",
    "juniper": null,
    "sources": [
@@ -11755,6 +11947,45 @@
    "price_history": [
     [
      "2026-12-09",
+     35590
+    ]
+   ],
+   "price_change": 0,
+   "gone": false,
+   "flags": [
+    "no-basic-warranty"
+   ]
+  },
+  {
+   "vin": "5YJSA1E48JF292037",
+   "source": "carvana",
+   "url": "https://www.carvana.com/vehicle/4982759",
+   "year": 2018,
+   "make": "Tesla",
+   "model": "Model S",
+   "trim": "P100D",
+   "price": 35590,
+   "miles": 51750,
+   "color": "White",
+   "dealer": "Carvana",
+   "where": "Delivered by Carvana",
+   "state": null,
+   "distance": null,
+   "accidents": null,
+   "owners": null,
+   "clean_title": null,
+   "image": "https://cdnblob.fastly.carvana.io/3007214578/post-large/normalized/zoomcrop/3007214578-edc-02.jpg?v=2026.12.18_10.59.40",
+   "search": "2017-2023 Tesla Model S",
+   "juniper": null,
+   "sources": [
+    "carvana"
+   ],
+   "also": [],
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "price_history": [
+    [
+     "2026-12-18",
      35590
     ]
    ],
@@ -11918,6 +12149,43 @@
    "flags": []
   },
   {
+   "vin": "5YJ3E1EA7RF728483",
+   "source": "carvana",
+   "url": "https://www.carvana.com/vehicle/4949423",
+   "year": 2024,
+   "make": "Tesla",
+   "model": "Model 3",
+   "trim": "Standard",
+   "price": 35990,
+   "miles": 31343,
+   "color": "Black",
+   "dealer": "Carvana",
+   "where": "Delivered by Carvana",
+   "state": null,
+   "distance": null,
+   "accidents": null,
+   "owners": null,
+   "clean_title": null,
+   "image": "https://cdnblob.fastly.carvana.io/3007121819/post-large/normalized/zoomcrop/3007121819-edc-02.jpg?v=2026.12.18_10.58.44",
+   "search": "2024-2026 Tesla Model 3",
+   "juniper": null,
+   "sources": [
+    "carvana"
+   ],
+   "also": [],
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "price_history": [
+    [
+     "2026-12-18",
+     35990
+    ]
+   ],
+   "price_change": 0,
+   "gone": false,
+   "flags": []
+  },
+  {
    "vin": "5YJ3E1EA0RF769098",
    "source": "carvana",
    "url": "https://www.carvana.com/vehicle/4877639",
@@ -11935,7 +12203,7 @@
    "accidents": null,
    "owners": null,
    "clean_title": null,
-   "image": "https://cdnblob.fastly.carvana.io/3006933620/post-large/normalized/zoomcrop/3006933620-edc-02.jpg?v=2026.12.18_4.54.52",
+   "image": "https://cdnblob.fastly.carvana.io/3006933620/post-large/normalized/zoomcrop/3006933620-edc-02.jpg?v=2026.12.18_10.58.44",
    "search": "2024-2026 Tesla Model 3",
    "juniper": null,
    "sources": [
@@ -11972,7 +12240,7 @@
    "accidents": null,
    "owners": null,
    "clean_title": null,
-   "image": "https://cdnblob.fastly.carvana.io/3007183550/post-large/normalized/zoomcrop/3007183550-edc-02.jpg?v=2026.12.18_4.54.52",
+   "image": "https://cdnblob.fastly.carvana.io/3007183550/post-large/normalized/zoomcrop/3007183550-edc-02.jpg?v=2026.12.18_10.58.44",
    "search": "2024-2026 Tesla Model 3",
    "juniper": null,
    "sources": [
@@ -12009,7 +12277,7 @@
    "accidents": null,
    "owners": null,
    "clean_title": null,
-   "image": "https://cdnblob.fastly.carvana.io/3007094907/post-large/normalized/zoomcrop/3007094907-edc-02.jpg?v=2026.12.18_4.55.49",
+   "image": "https://cdnblob.fastly.carvana.io/3007094907/post-large/normalized/zoomcrop/3007094907-edc-02.jpg?v=2026.12.18_10.59.40",
    "search": "2017-2023 Tesla Model S",
    "juniper": null,
    "sources": [
@@ -12105,7 +12373,7 @@
    "accidents": null,
    "owners": null,
    "clean_title": null,
-   "image": "https://cdnblob.fastly.carvana.io/2004879372/post-large/normalized/zoomcrop/2004879372-edc-02.jpg?v=2026.12.18_4.54.52",
+   "image": "https://cdnblob.fastly.carvana.io/2004879372/post-large/normalized/zoomcrop/2004879372-edc-02.jpg?v=2026.12.18_10.58.44",
    "search": "2024-2026 Tesla Model 3",
    "juniper": null,
    "sources": [
@@ -12144,7 +12412,7 @@
    "accidents": 0,
    "owners": 1,
    "clean_title": false,
-   "deal": null,
+   "deal": "HIGH",
    "image": "https://listings-prod.tcimg.net/listings/48120/99/88/5YJSA1E58NF478899/001_2026120310.jpg",
    "search": "2017-2023 Tesla Model S",
    "juniper": null,
@@ -12210,7 +12478,7 @@
    "accidents": null,
    "owners": null,
    "clean_title": null,
-   "image": "https://cdnblob.fastly.carvana.io/3007195930/post-large/normalized/zoomcrop/3007195930-edc-02.jpg?v=2026.12.18_4.54.52",
+   "image": "https://cdnblob.fastly.carvana.io/3007195930/post-large/normalized/zoomcrop/3007195930-edc-02.jpg?v=2026.12.18_10.58.44",
    "search": "2024-2026 Tesla Model 3",
    "juniper": null,
    "sources": [
@@ -12247,7 +12515,7 @@
    "accidents": null,
    "owners": null,
    "clean_title": null,
-   "image": "https://cdnblob.fastly.carvana.io/3007182078/post-large/normalized/zoomcrop/3007182078-edc-02.jpg?v=2026.12.18_4.54.52",
+   "image": "https://cdnblob.fastly.carvana.io/3007182078/post-large/normalized/zoomcrop/3007182078-edc-02.jpg?v=2026.12.18_10.58.44",
    "search": "2024-2026 Tesla Model 3",
    "juniper": null,
    "sources": [
@@ -12284,7 +12552,7 @@
    "accidents": null,
    "owners": null,
    "clean_title": null,
-   "image": "https://cdnblob.fastly.carvana.io/3007177243/post-large/normalized/zoomcrop/3007177243-edc-02.jpg?v=2026.12.18_4.54.52",
+   "image": "https://cdnblob.fastly.carvana.io/3007177243/post-large/normalized/zoomcrop/3007177243-edc-02.jpg?v=2026.12.18_10.58.44",
    "search": "2024-2026 Tesla Model 3",
    "juniper": null,
    "sources": [
@@ -12321,7 +12589,7 @@
    "accidents": null,
    "owners": null,
    "clean_title": null,
-   "image": "https://cdnblob.fastly.carvana.io/3007139283/post-large/normalized/zoomcrop/3007139283-edc-02.jpg?v=2026.12.18_4.54.52",
+   "image": "https://cdnblob.fastly.carvana.io/3007139283/post-large/normalized/zoomcrop/3007139283-edc-02.jpg?v=2026.12.18_10.58.44",
    "search": "2024-2026 Tesla Model 3",
    "juniper": null,
    "sources": [
@@ -12358,7 +12626,7 @@
    "accidents": null,
    "owners": null,
    "clean_title": null,
-   "image": "https://cdnblob.fastly.carvana.io/3007242156/post-large/normalized/zoomcrop/3007242156-edc-02.jpg?v=2026.12.18_4.54.52",
+   "image": "https://cdnblob.fastly.carvana.io/3007242156/post-large/normalized/zoomcrop/3007242156-edc-02.jpg?v=2026.12.18_10.58.44",
    "search": "2024-2026 Tesla Model 3",
    "juniper": null,
    "sources": [
@@ -12376,6 +12644,45 @@
    "price_change": 0,
    "gone": false,
    "flags": []
+  },
+  {
+   "vin": "5YJ3E1EA3RF854369",
+   "source": "carvana",
+   "url": "https://www.carvana.com/vehicle/4918857",
+   "year": 2024,
+   "make": "Tesla",
+   "model": "Model 3",
+   "trim": "Long Range",
+   "price": 36990,
+   "miles": 51959,
+   "color": "Black",
+   "dealer": "Carvana",
+   "where": "Delivered by Carvana",
+   "state": null,
+   "distance": null,
+   "accidents": null,
+   "owners": null,
+   "clean_title": null,
+   "image": "https://cdnblob.fastly.carvana.io/3007049308/post-large/normalized/zoomcrop/3007049308-edc-02.jpg?v=2026.12.18_10.58.44",
+   "search": "2024-2026 Tesla Model 3",
+   "juniper": null,
+   "sources": [
+    "carvana"
+   ],
+   "also": [],
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "price_history": [
+    [
+     "2026-12-18",
+     36990
+    ]
+   ],
+   "price_change": 0,
+   "gone": false,
+   "flags": [
+    "no-basic-warranty"
+   ]
   },
   {
    "vin": "5YJ3E1EA5RF757805",
@@ -12396,7 +12703,7 @@
    "accidents": 0,
    "owners": 2,
    "clean_title": true,
-   "kbb_fair": 34810,
+   "kbb_fair": 34790,
    "image": "https://images.autotrader.com/hn/c/0642f8a0147a40b9877c498ad5741308.jpg",
    "search": "2024-2026 Tesla Model 3",
    "juniper": null,
@@ -12459,7 +12766,7 @@
    "accidents": 0,
    "owners": 1,
    "clean_title": false,
-   "deal": null,
+   "deal": "FAIR",
    "image": "https://listings-prod.tcimg.net/listings/48120/65/19/5YJ3E1EB9RF791965/001_2026111904.jpg",
    "search": "2024-2026 Tesla Model 3",
    "juniper": null,
@@ -12542,43 +12849,6 @@
    ]
   },
   {
-   "vin": "5YJ3E1EA1RF743920",
-   "source": "carvana",
-   "url": "https://www.carvana.com/vehicle/4927740",
-   "year": 2024,
-   "make": "Tesla",
-   "model": "Model 3",
-   "trim": "Standard",
-   "price": 37590,
-   "miles": 32322,
-   "color": "White",
-   "dealer": "Carvana",
-   "where": "Delivered by Carvana",
-   "state": null,
-   "distance": null,
-   "accidents": null,
-   "owners": null,
-   "clean_title": null,
-   "image": "https://cdnblob.fastly.carvana.io/3007074978/post-large/normalized/zoomcrop/3007074978-edc-02.jpg?v=2026.12.18_4.54.52",
-   "search": "2024-2026 Tesla Model 3",
-   "juniper": null,
-   "sources": [
-    "carvana"
-   ],
-   "also": [],
-   "first_seen": "2026-12-02",
-   "last_seen": "2026-12-18",
-   "price_history": [
-    [
-     "2026-12-02",
-     37590
-    ]
-   ],
-   "price_change": 0,
-   "gone": false,
-   "flags": []
-  },
-  {
    "vin": "5YJ3E1EA5RF726490",
    "source": "carvana",
    "url": "https://www.carvana.com/vehicle/4961441",
@@ -12596,7 +12866,7 @@
    "accidents": null,
    "owners": null,
    "clean_title": null,
-   "image": "https://cdnblob.fastly.carvana.io/3007134482/post-large/normalized/zoomcrop/3007134482-edc-02.jpg?v=2026.12.18_4.54.52",
+   "image": "https://cdnblob.fastly.carvana.io/3007134482/post-large/normalized/zoomcrop/3007134482-edc-02.jpg?v=2026.12.18_10.58.44",
    "search": "2024-2026 Tesla Model 3",
    "juniper": null,
    "sources": [
@@ -12608,6 +12878,43 @@
    "price_history": [
     [
      "2026-12-11",
+     37590
+    ]
+   ],
+   "price_change": 0,
+   "gone": false,
+   "flags": []
+  },
+  {
+   "vin": "5YJ3E1EA1RF743920",
+   "source": "carvana",
+   "url": "https://www.carvana.com/vehicle/4927740",
+   "year": 2024,
+   "make": "Tesla",
+   "model": "Model 3",
+   "trim": "Standard",
+   "price": 37590,
+   "miles": 32322,
+   "color": "White",
+   "dealer": "Carvana",
+   "where": "Delivered by Carvana",
+   "state": null,
+   "distance": null,
+   "accidents": null,
+   "owners": null,
+   "clean_title": null,
+   "image": "https://cdnblob.fastly.carvana.io/3007074978/post-large/normalized/zoomcrop/3007074978-edc-02.jpg?v=2026.12.18_10.58.44",
+   "search": "2024-2026 Tesla Model 3",
+   "juniper": null,
+   "sources": [
+    "carvana"
+   ],
+   "also": [],
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-18",
+   "price_history": [
+    [
+     "2026-12-02",
      37590
     ]
    ],
@@ -12633,7 +12940,7 @@
    "accidents": null,
    "owners": null,
    "clean_title": null,
-   "image": "https://cdnblob.fastly.carvana.io/3007204045/post-large/normalized/zoomcrop/3007204045-edc-02.jpg?v=2026.12.18_4.54.52",
+   "image": "https://cdnblob.fastly.carvana.io/3007204045/post-large/normalized/zoomcrop/3007204045-edc-02.jpg?v=2026.12.18_10.58.44",
    "search": "2024-2026 Tesla Model 3",
    "juniper": null,
    "sources": [
@@ -12672,7 +12979,7 @@
    "accidents": null,
    "owners": null,
    "clean_title": null,
-   "image": "https://cdnblob.fastly.carvana.io/3007180841/post-large/normalized/zoomcrop/3007180841-edc-02.jpg?v=2026.12.18_4.55.49",
+   "image": "https://cdnblob.fastly.carvana.io/3007180841/post-large/normalized/zoomcrop/3007180841-edc-02.jpg?v=2026.12.18_10.59.40",
    "search": "2017-2023 Tesla Model S",
    "juniper": null,
    "sources": [
@@ -12850,43 +13157,6 @@
    "flags": []
   },
   {
-   "vin": "5YJ3E1EA8RF859938",
-   "source": "carvana",
-   "url": "https://www.carvana.com/vehicle/4886633",
-   "year": 2024,
-   "make": "Tesla",
-   "model": "Model 3",
-   "trim": "Long Range",
-   "price": 37990,
-   "miles": 38506,
-   "color": "Silver",
-   "dealer": "Carvana",
-   "where": "Delivered by Carvana",
-   "state": null,
-   "distance": null,
-   "accidents": null,
-   "owners": null,
-   "clean_title": null,
-   "image": "https://cdnblob.fastly.carvana.io/3006946579/post-large/normalized/zoomcrop/3006946579-edc-02.jpg?v=2026.12.18_4.54.52",
-   "search": "2024-2026 Tesla Model 3",
-   "juniper": null,
-   "sources": [
-    "carvana"
-   ],
-   "also": [],
-   "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18",
-   "price_history": [
-    [
-     "2026-12-18",
-     37990
-    ]
-   ],
-   "price_change": 0,
-   "gone": false,
-   "flags": []
-  },
-  {
    "vin": "5YJ3E1EA3RF731283",
    "source": "carvana",
    "url": "https://www.carvana.com/vehicle/4933295",
@@ -12904,7 +13174,7 @@
    "accidents": null,
    "owners": null,
    "clean_title": null,
-   "image": "https://cdnblob.fastly.carvana.io/3007083640/post-large/normalized/zoomcrop/3007083640-edc-02.jpg?v=2026.12.18_4.54.52",
+   "image": "https://cdnblob.fastly.carvana.io/3007083640/post-large/normalized/zoomcrop/3007083640-edc-02.jpg?v=2026.12.18_10.58.44",
    "search": "2024-2026 Tesla Model 3",
    "juniper": null,
    "sources": [
@@ -12941,7 +13211,7 @@
    "accidents": null,
    "owners": null,
    "clean_title": null,
-   "image": "https://cdnblob.fastly.carvana.io/3007224612/post-large/normalized/zoomcrop/3007224612-edc-02.jpg?v=2026.12.18_4.54.52",
+   "image": "https://cdnblob.fastly.carvana.io/3007224612/post-large/normalized/zoomcrop/3007224612-edc-02.jpg?v=2026.12.18_10.58.44",
    "search": "2024-2026 Tesla Model 3",
    "juniper": null,
    "sources": [
@@ -12978,7 +13248,7 @@
    "accidents": null,
    "owners": null,
    "clean_title": null,
-   "image": "https://cdnblob.fastly.carvana.io/3007205896/post-large/normalized/zoomcrop/3007205896-edc-02.jpg?v=2026.12.18_4.54.52",
+   "image": "https://cdnblob.fastly.carvana.io/3007205896/post-large/normalized/zoomcrop/3007205896-edc-02.jpg?v=2026.12.18_10.58.44",
    "search": "2024-2026 Tesla Model 3",
    "juniper": null,
    "sources": [
@@ -13015,7 +13285,7 @@
    "accidents": null,
    "owners": null,
    "clean_title": null,
-   "image": "https://cdnblob.fastly.carvana.io/3007131361/post-large/normalized/zoomcrop/3007131361-edc-02.jpg?v=2026.12.18_4.54.52",
+   "image": "https://cdnblob.fastly.carvana.io/3007131361/post-large/normalized/zoomcrop/3007131361-edc-02.jpg?v=2026.12.18_10.58.44",
    "search": "2024-2026 Tesla Model 3",
    "juniper": null,
    "sources": [
@@ -13052,7 +13322,44 @@
    "accidents": null,
    "owners": null,
    "clean_title": null,
-   "image": "https://cdnblob.fastly.carvana.io/3007234620/post-large/normalized/zoomcrop/3007234620-edc-02.jpg?v=2026.12.18_4.54.52",
+   "image": "https://cdnblob.fastly.carvana.io/3007234620/post-large/normalized/zoomcrop/3007234620-edc-02.jpg?v=2026.12.18_10.58.44",
+   "search": "2024-2026 Tesla Model 3",
+   "juniper": null,
+   "sources": [
+    "carvana"
+   ],
+   "also": [],
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "price_history": [
+    [
+     "2026-12-18",
+     37990
+    ]
+   ],
+   "price_change": 0,
+   "gone": false,
+   "flags": []
+  },
+  {
+   "vin": "5YJ3E1EA8RF859938",
+   "source": "carvana",
+   "url": "https://www.carvana.com/vehicle/4886633",
+   "year": 2024,
+   "make": "Tesla",
+   "model": "Model 3",
+   "trim": "Long Range",
+   "price": 37990,
+   "miles": 38506,
+   "color": "Silver",
+   "dealer": "Carvana",
+   "where": "Delivered by Carvana",
+   "state": null,
+   "distance": null,
+   "accidents": null,
+   "owners": null,
+   "clean_title": null,
+   "image": "https://cdnblob.fastly.carvana.io/3006946579/post-large/normalized/zoomcrop/3006946579-edc-02.jpg?v=2026.12.18_4.54.52",
    "search": "2024-2026 Tesla Model 3",
    "juniper": null,
    "sources": [
@@ -13306,7 +13613,7 @@
    "accidents": null,
    "owners": null,
    "clean_title": null,
-   "image": "https://cdnblob.fastly.carvana.io/3007179547/post-large/normalized/zoomcrop/3007179547-edc-02.jpg?v=2026.12.18_4.54.52",
+   "image": "https://cdnblob.fastly.carvana.io/3007179547/post-large/normalized/zoomcrop/3007179547-edc-02.jpg?v=2026.12.18_10.58.44",
    "search": "2024-2026 Tesla Model 3",
    "juniper": null,
    "sources": [
@@ -13343,7 +13650,7 @@
    "accidents": null,
    "owners": null,
    "clean_title": null,
-   "image": "https://cdnblob.fastly.carvana.io/3007090105/post-large/normalized/zoomcrop/3007090105-edc-02.jpg?v=2026.12.18_4.54.52",
+   "image": "https://cdnblob.fastly.carvana.io/3007090105/post-large/normalized/zoomcrop/3007090105-edc-02.jpg?v=2026.12.18_10.58.44",
    "search": "2024-2026 Tesla Model 3",
    "juniper": null,
    "sources": [
@@ -13476,7 +13783,7 @@
    "accidents": 0,
    "owners": 1,
    "clean_title": null,
-   "deal": null,
+   "deal": "GREAT",
    "image": "https://listings-prod.tcimg.net/listings/220075/23/01/5YJ3E1EA1SF980123/001_2026120910.jpg",
    "search": "2024-2026 Tesla Model 3",
    "juniper": null,
@@ -13540,7 +13847,7 @@
    "accidents": 0,
    "owners": 1,
    "clean_title": false,
-   "deal": null,
+   "deal": "HIGH",
    "image": "https://listings-prod.tcimg.net/listings/48120/13/49/5YJSA1E50NF474913/001_2026120504.jpg",
    "search": "2017-2023 Tesla Model S",
    "juniper": null,
@@ -13704,7 +14011,7 @@
    "accidents": null,
    "owners": null,
    "clean_title": null,
-   "image": "https://cdnblob.fastly.carvana.io/3007137297/post-large/normalized/zoomcrop/3007137297-edc-02.jpg?v=2026.12.18_4.54.52",
+   "image": "https://cdnblob.fastly.carvana.io/3007137297/post-large/normalized/zoomcrop/3007137297-edc-02.jpg?v=2026.12.18_10.58.44",
    "search": "2024-2026 Tesla Model 3",
    "juniper": null,
    "sources": [
@@ -13741,7 +14048,7 @@
    "accidents": null,
    "owners": null,
    "clean_title": null,
-   "image": "https://cdnblob.fastly.carvana.io/3007186203/post-large/normalized/zoomcrop/3007186203-edc-02.jpg?v=2026.12.18_4.54.52",
+   "image": "https://cdnblob.fastly.carvana.io/3007186203/post-large/normalized/zoomcrop/3007186203-edc-02.jpg?v=2026.12.18_10.58.44",
    "search": "2024-2026 Tesla Model 3",
    "juniper": null,
    "sources": [
@@ -13778,7 +14085,7 @@
    "accidents": null,
    "owners": null,
    "clean_title": null,
-   "image": "https://cdnblob.fastly.carvana.io/3007203285/post-large/normalized/zoomcrop/3007203285-edc-02.jpg?v=2026.12.18_4.54.52",
+   "image": "https://cdnblob.fastly.carvana.io/3007203285/post-large/normalized/zoomcrop/3007203285-edc-02.jpg?v=2026.12.18_10.58.44",
    "search": "2024-2026 Tesla Model 3",
    "juniper": null,
    "sources": [
@@ -13815,7 +14122,7 @@
    "accidents": null,
    "owners": null,
    "clean_title": null,
-   "image": "https://cdnblob.fastly.carvana.io/3007195526/post-large/normalized/zoomcrop/3007195526-edc-02.jpg?v=2026.12.18_4.54.52",
+   "image": "https://cdnblob.fastly.carvana.io/3007195526/post-large/normalized/zoomcrop/3007195526-edc-02.jpg?v=2026.12.18_10.58.44",
    "search": "2024-2026 Tesla Model 3",
    "juniper": null,
    "sources": [
@@ -13881,7 +14188,7 @@
    "trim": "Long Range AWD",
    "drive": "AWD",
    "price": 39351,
-   "miles": 22675,
+   "miles": 22676,
    "color": "Ultra Red",
    "dealer": "Fred Beans Kia of Mechanicsburg",
    "where": "Mechanicsburg, PA",
@@ -13891,7 +14198,7 @@
    "accidents": 0,
    "owners": 1,
    "clean_title": true,
-   "deal": "FAIR",
+   "deal": "GREAT",
    "image": "https://listings-prod.tcimg.net/listings/87707/59/31/5YJ3E1EB6RF813159/001_2026121606.jpg",
    "search": "2024-2026 Tesla Model 3",
    "juniper": null,
@@ -13955,19 +14262,19 @@
    "cg_value": 39816,
    "sources": [
     "kbb",
-    "cars.com",
-    "cargurus"
+    "cargurus",
+    "cars.com"
    ],
    "also": [
+    {
+     "source": "cargurus",
+     "url": "https://www.cargurus.com/details/461436449",
+     "price": 40183
+    },
     {
      "source": "cars.com",
      "url": "https://www.cars.com/vehicledetail/2eb301ce-b452-4bab-ad70-128c182837d2/",
      "price": 40183
-    },
-    {
-     "source": "cargurus",
-     "url": "https://www.cargurus.com/details/461436449",
-     "price": 40795
     }
    ],
    "first_seen": "2026-11-20",
@@ -14044,13 +14351,13 @@
   },
   {
    "vin": "5YJ3E1EA0SF995051",
-   "source": "cargurus",
-   "url": "https://www.cargurus.com/details/465529689",
+   "source": "truecar",
+   "url": "https://www.truecar.com/used-cars-for-sale/listing/5YJ3E1EA0SF995051/",
    "year": 2025,
    "make": "Tesla",
    "model": "Model 3",
    "trim": "Long Range RWD",
-   "drive": "REAR_WHEEL_DRIVE",
+   "drive": "RWD",
    "price": 39775,
    "miles": 17246,
    "color": "Gray",
@@ -14058,31 +14365,31 @@
    "where": "Old Bridge, NJ",
    "state": "NJ",
    "distance": 17,
+   "listed": "2026-12-01",
    "accidents": 0,
    "owners": 1,
    "clean_title": true,
    "deal": "FAIR",
-   "deal_by": "CarGurus",
-   "cg_value": 39468,
-   "image": "https://static.cargurus.com/images/forsale/2026/12/09/16/09/2025_tesla_model_3-pic-7001051273424714244-1024x768.jpeg",
+   "image": "https://listings-prod.tcimg.net/listings/3697/51/50/5YJ3E1EA0SF995051/001_2026121104.jpg",
    "search": "2024-2026 Tesla Model 3",
    "juniper": null,
-   "listed": "2026-12-01",
+   "deal_by": "CarGurus",
+   "cg_value": 39468,
    "sources": [
+    "truecar",
     "cargurus",
-    "cars.com",
-    "truecar"
+    "cars.com"
    ],
    "also": [
+    {
+     "source": "cargurus",
+     "url": "https://www.cargurus.com/details/465529689",
+     "price": 39775
+    },
     {
      "source": "cars.com",
      "url": "https://www.cars.com/vehicledetail/1844c249-2445-44b4-8d48-099900179906/",
      "price": 39775
-    },
-    {
-     "source": "truecar",
-     "url": "https://www.truecar.com/used-cars-for-sale/listing/5YJ3E1EA0SF995051/",
-     "price": 40180
     }
    ],
    "first_seen": "2026-11-30",
@@ -14284,7 +14591,7 @@
    "accidents": 0,
    "owners": 1,
    "clean_title": true,
-   "deal": "GOOD",
+   "deal": "FAIR",
    "image": "https://listings-prod.tcimg.net/listings/5561/72/15/5YJ3E1EA2SF021572/001_2026121508.jpg",
    "search": "2024-2026 Tesla Model 3",
    "juniper": null,
@@ -14345,7 +14652,7 @@
    "accidents": 0,
    "owners": 1,
    "clean_title": true,
-   "deal": "GOOD",
+   "deal": "FAIR",
    "image": "https://listings-prod.tcimg.net/listings/460515/65/25/5YJ3E1EA9SF002565/001_2026121704.jpg",
    "search": "2024-2026 Tesla Model 3",
    "juniper": null,
@@ -14509,33 +14816,41 @@
   },
   {
    "vin": "5YJ3E1EA7TF168570",
-   "source": "cargurus",
-   "url": "https://www.cargurus.com/details/467016700",
+   "source": "kbb",
+   "url": "https://www.kbb.com/cars-for-sale/vehicle/798805744",
    "year": 2026,
    "make": "Tesla",
    "model": "Model 3",
-   "trim": "Standard RWD",
-   "drive": "REAR_WHEEL_DRIVE",
+   "trim": "Standard Range",
+   "drive": "RWD",
    "price": 40800,
    "miles": 12986,
    "color": "White",
-   "dealer": "Space Auto Group",
+   "dealer": "Space Auto Group LLC",
    "where": "East Brunswick, NJ",
    "state": "NJ",
    "distance": 17,
-   "accidents": null,
+   "accidents": 0,
    "owners": null,
-   "clean_title": null,
+   "clean_title": true,
+   "kbb_fair": 35550,
+   "image": "https://images.autotrader.com/hn/c/227033fa04d545c6a2c121d90a8bae88.jpg",
+   "search": "2024-2026 Tesla Model 3",
+   "juniper": null,
    "deal": "HIGH",
    "deal_by": "CarGurus",
    "cg_value": 38284,
-   "image": "https://static.cargurus.com/images/forsale/2026/12/17/19/43/2026_tesla_model_3-pic-7118735310012508030-1024x768.jpeg",
-   "search": "2024-2026 Tesla Model 3",
-   "juniper": null,
    "sources": [
+    "kbb",
     "cargurus"
    ],
-   "also": [],
+   "also": [
+    {
+     "source": "cargurus",
+     "url": "https://www.cargurus.com/details/467016700",
+     "price": 40800
+    }
+   ],
    "first_seen": "2026-12-18",
    "last_seen": "2026-12-18",
    "price_history": [
@@ -14613,7 +14928,7 @@
    "trim": "Long Range RWD",
    "drive": "REAR_WHEEL_DRIVE",
    "price": 41900,
-   "miles": 1578,
+   "miles": 1721,
    "color": "Deep Blue Metallic",
    "dealer": "Lighthouse Motors Inc.",
    "where": "Pleasantville, NJ",
@@ -14625,13 +14940,20 @@
    "deal": null,
    "deal_by": "CarGurus",
    "cg_value": null,
-   "image": null,
+   "image": "https://static.cargurus.com/images/forsale/2026/12/18/04/52/2026_tesla_model_y-pic-3350013054146599836-1024x768.jpeg",
    "search": "Tesla Model Y Juniper",
    "juniper": "yes",
    "sources": [
-    "cargurus"
+    "cargurus",
+    "cars.com"
    ],
-   "also": [],
+   "also": [
+    {
+     "source": "cars.com",
+     "url": "https://www.cars.com/vehicledetail/319fabe6-c74b-4cf7-9e42-1ec1d63f4ca8/",
+     "price": 41900
+    }
+   ],
    "first_seen": "2026-12-18",
    "last_seen": "2026-12-18",
    "price_history": [
@@ -14985,7 +15307,7 @@
    "accidents": 0,
    "owners": 1,
    "clean_title": false,
-   "deal": null,
+   "deal": "FAIR",
    "image": "https://listings-prod.tcimg.net/listings/220075/17/13/5YJ3E1ET1RF871317/001_2026121708.jpg",
    "search": "2024-2026 Tesla Model 3",
    "juniper": null,
@@ -15042,7 +15364,7 @@
    "accidents": 0,
    "owners": 0,
    "clean_title": null,
-   "deal": null,
+   "deal": "FAIR",
    "image": "https://listings-prod.tcimg.net/listings/220075/91/60/5YJ3E1EA6TF146091/001_2026111721.jpg",
    "search": "2024-2026 Tesla Model 3",
    "juniper": null,
@@ -15613,7 +15935,6 @@
    "sources": [
     "kbb",
     "cargurus",
-    "cars.com",
     "truecar"
    ],
    "also": [
@@ -15621,11 +15942,6 @@
      "source": "cargurus",
      "url": "https://www.cargurus.com/details/466532184",
      "price": 43995
-    },
-    {
-     "source": "cars.com",
-     "url": "https://www.cars.com/vehicledetail/5ed20eb3-620d-4748-bc56-2f38967b159a/",
-     "price": 44794
     },
     {
      "source": "truecar",
@@ -15733,17 +16049,17 @@
    "accidents": 0,
    "owners": 1,
    "clean_title": false,
-   "kbb_fair": 47670,
+   "kbb_fair": 49120,
    "image": "https://images.autotrader.com/hn/c/aea7d721eb9a43e38441c774170acd95.jpg",
    "search": "Tesla Model Y Juniper",
    "juniper": "yes",
    "deal_by": "CarGurus",
    "listed": "2026-12-17",
+   "deal": "EXCELLENT",
    "sources": [
     "kbb",
     "cargurus",
-    "truecar",
-    "cars.com"
+    "truecar"
    ],
    "also": [
     {
@@ -15754,11 +16070,6 @@
     {
      "source": "truecar",
      "url": "https://www.truecar.com/used-cars-for-sale/listing/7SAYGDEE9TA386529/",
-     "price": 44994
-    },
-    {
-     "source": "cars.com",
-     "url": "https://www.cars.com/vehicledetail/64b56c2b-274c-422e-b842-faa3431ba3c5/",
      "price": 44994
     }
    ],
@@ -15794,7 +16105,7 @@
    "accidents": null,
    "owners": null,
    "clean_title": null,
-   "image": "https://cdnblob.fastly.carvana.io/3006655004/post-large/normalized/zoomcrop/3006655004-edc-02.jpg?v=2026.12.18_4.56.17",
+   "image": "https://cdnblob.fastly.carvana.io/3006655004/post-large/normalized/zoomcrop/3006655004-edc-02.jpg?v=2026.12.18_11.0.8",
    "search": "Tesla Model Y Juniper",
    "juniper": "yes",
    "sources": [
@@ -16035,8 +16346,7 @@
    "sources": [
     "truecar",
     "kbb",
-    "cargurus",
-    "cars.com"
+    "cargurus"
    ],
    "also": [
     {
@@ -16047,11 +16357,6 @@
     {
      "source": "cargurus",
      "url": "https://www.cargurus.com/details/466426740",
-     "price": 44999
-    },
-    {
-     "source": "cars.com",
-     "url": "https://www.cars.com/vehicledetail/1ad60575-4e79-4b21-83e5-2e94201e97b4/",
      "price": 44999
     }
    ],
@@ -16118,7 +16423,7 @@
    "trim": "Performance",
    "drive": "AWD4WD",
    "price": 45971,
-   "miles": 25716,
+   "miles": 25724,
    "color": "Stealth Gray",
    "dealer": "Davis Honda",
    "where": "Burlington, NJ",
@@ -16161,59 +16466,6 @@
     ]
    ],
    "price_change": 0,
-   "gone": false,
-   "flags": []
-  },
-  {
-   "vin": "5YJ3E1ET5SF060867",
-   "source": "cargurus",
-   "url": "https://www.cargurus.com/details/465812222",
-   "year": 2025,
-   "make": "Tesla",
-   "model": "Model 3",
-   "trim": "Performance AWD",
-   "drive": "ALL_WHEEL_DRIVE",
-   "price": 45988,
-   "miles": 17530,
-   "color": "Pearl White Multi-Coat",
-   "dealer": "BMW of Wyoming Valley",
-   "where": "Plains Township, PA",
-   "state": "PA",
-   "distance": 94,
-   "accidents": 0,
-   "owners": 1,
-   "clean_title": true,
-   "deal": "EXCELLENT",
-   "deal_by": "CarGurus",
-   "cg_value": 48906,
-   "image": "https://static.cargurus.com/images/forsale/2026/12/15/06/16/2025_tesla_model_3-pic-1654139369599564661-1024x768.jpeg",
-   "search": "2024-2026 Tesla Model 3",
-   "juniper": null,
-   "listed": "2026-12-03",
-   "sources": [
-    "cargurus",
-    "truecar"
-   ],
-   "also": [
-    {
-     "source": "truecar",
-     "url": "https://www.truecar.com/used-cars-for-sale/listing/5YJ3E1ET5SF060867/",
-     "price": 46499
-    }
-   ],
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-18",
-   "price_history": [
-    [
-     "2026-12-04",
-     46288
-    ],
-    [
-     "2026-12-15",
-     45988
-    ]
-   ],
-   "price_change": -300,
    "gone": false,
    "flags": []
   },
@@ -16436,7 +16688,7 @@
    "accidents": 0,
    "owners": 1,
    "clean_title": true,
-   "deal": "GOOD",
+   "deal": "GREAT",
    "image": "https://listings-prod.tcimg.net/listings/119841/50/37/5YJ3E1ET3TF143750/001_2026112507.jpg",
    "search": "2024-2026 Tesla Model 3",
    "juniper": null,
@@ -18394,6 +18646,49 @@
    "gone": true,
    "flags": [
     "accident"
+   ]
+  },
+  {
+   "vin": "5YJ3E1EB9PF390624",
+   "source": "cargurus",
+   "url": "https://www.cargurus.com/details/415163646",
+   "year": 2023,
+   "make": "Tesla",
+   "model": "Model 3",
+   "trim": "Long Range AWD",
+   "drive": "ALL_WHEEL_DRIVE",
+   "price": 25898,
+   "miles": 54063,
+   "color": "Midnight Silver Metallic",
+   "dealer": "Springfield Luxury Automall",
+   "where": "Springfield, NJ",
+   "state": "NJ",
+   "distance": 3,
+   "accidents": null,
+   "owners": null,
+   "clean_title": null,
+   "deal": "EXCELLENT",
+   "deal_by": "CarGurus",
+   "cg_value": 28443,
+   "image": "https://static.cargurus.com/images/forsale/2026/10/27/06/40/2023_tesla_model_3-pic-6315265452808886445-1024x768.jpeg",
+   "search": "2021-2023 Tesla Model 3",
+   "juniper": null,
+   "sources": [
+    "cargurus"
+   ],
+   "also": [],
+   "first_seen": "2026-11-26",
+   "last_seen": "2026-12-18",
+   "price_history": [
+    [
+     "2026-11-26",
+     25898
+    ]
+   ],
+   "price_change": 0,
+   "gone": true,
+   "flags": [
+    "no-basic-warranty"
    ]
   },
   {
@@ -20894,6 +21189,59 @@
    "flags": [
     "title-conflict"
    ]
+  },
+  {
+   "vin": "5YJ3E1ET5SF060867",
+   "source": "cargurus",
+   "url": "https://www.cargurus.com/details/465812222",
+   "year": 2025,
+   "make": "Tesla",
+   "model": "Model 3",
+   "trim": "Performance AWD",
+   "drive": "ALL_WHEEL_DRIVE",
+   "price": 45988,
+   "miles": 17530,
+   "color": "Pearl White Multi-Coat",
+   "dealer": "BMW of Wyoming Valley",
+   "where": "Plains Township, PA",
+   "state": "PA",
+   "distance": 94,
+   "accidents": 0,
+   "owners": 1,
+   "clean_title": true,
+   "deal": "EXCELLENT",
+   "deal_by": "CarGurus",
+   "cg_value": 48906,
+   "image": "https://static.cargurus.com/images/forsale/2026/12/15/06/16/2025_tesla_model_3-pic-1654139369599564661-1024x768.jpeg",
+   "search": "2024-2026 Tesla Model 3",
+   "juniper": null,
+   "listed": "2026-12-03",
+   "sources": [
+    "cargurus",
+    "truecar"
+   ],
+   "also": [
+    {
+     "source": "truecar",
+     "url": "https://www.truecar.com/used-cars-for-sale/listing/5YJ3E1ET5SF060867/",
+     "price": 46499
+    }
+   ],
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-18",
+   "price_history": [
+    [
+     "2026-12-04",
+     46288
+    ],
+    [
+     "2026-12-15",
+     45988
+    ]
+   ],
+   "price_change": -300,
+   "gone": true,
+   "flags": []
   },
   {
    "vin": "5YJ3E1ET8RF870150",
