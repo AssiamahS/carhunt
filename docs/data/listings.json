@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T23:41:48Z",
+ "updated": "2026-12-25T05:11:43Z",
  "errors": [
   "browser could not load https://www.cars.com/shopping/results/?makes[]=tesla&models[]=tesla-model_3&zip=07083&maximum_distance=150&stock_type=used&sort=list_price&year_min=2024&year_max=2026",
   "browser could not load https://www.carvana.com/cars/filters?cvnaid=eyJmaWx0ZXJzIjp7Im1ha2VzIjpbeyJuYW1lIjoiVGVzbGEiLCJtb2RlbHMiOlt7Im5hbWUiOiJNb2RlbCAzIn1dfV0sInllYXIiOnsibWluIjoyMDI0LCJtYXgiOjIwMjZ9fSwic29ydEJ5IjoiTG93ZXN0UHJpY2UifQ",
@@ -211,11 +211,11 @@
     "cargurus"
    ],
    "also": [],
-   "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
-     "2026-12-24",
+     "2026-12-25",
      17199
     ]
    ],
@@ -261,7 +261,7 @@
     }
    ],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-20",
@@ -328,7 +328,7 @@
     }
    ],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-20",
@@ -375,7 +375,7 @@
    ],
    "also": [],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-20",
@@ -430,7 +430,7 @@
     }
    ],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-20",
@@ -541,7 +541,7 @@
    "image": "https://static.cargurus.com/images/forsale/2026/12/04/08/07/2021_tesla_model_3-pic-4794213255590014679-1024x768.jpeg",
    "search": "2021-2023 Tesla Model 3",
    "juniper": null,
-   "kbb_fair": 19720,
+   "kbb_fair": 20120,
    "sources": [
     "cargurus",
     "kbb"
@@ -554,7 +554,7 @@
     }
    ],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-20",
@@ -614,7 +614,7 @@
     }
    ],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-20",
@@ -743,7 +743,7 @@
     }
    ],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-20",
@@ -967,7 +967,7 @@
    ],
    "also": [],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-24",
@@ -1024,7 +1024,7 @@
     }
    ],
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-21",
@@ -1152,7 +1152,7 @@
    ],
    "also": [],
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-22",
@@ -1210,7 +1210,7 @@
     }
    ],
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-19",
@@ -1265,7 +1265,7 @@
    ],
    "also": [],
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-21",
@@ -1360,7 +1360,7 @@
     }
    ],
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-21",
@@ -1430,7 +1430,7 @@
     }
    ],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-20",
@@ -1449,64 +1449,6 @@
    "gone": false,
    "flags": [
     "accident",
-    "no-basic-warranty"
-   ]
-  },
-  {
-   "vin": "5YJ3E1EA1MF907806",
-   "source": "truecar",
-   "url": "https://www.truecar.com/used-cars-for-sale/listing/5YJ3E1EA1MF907806/",
-   "year": 2021,
-   "make": "Tesla",
-   "model": "Model 3",
-   "trim": "Standard Range Plus RWD",
-   "drive": "RWD",
-   "price": 21499,
-   "miles": 60576,
-   "color": "Pearl White Multi-Coat",
-   "dealer": "CarVision of Trooper",
-   "where": "Trooper, PA",
-   "state": "PA",
-   "distance": 70,
-   "listed": "2026-12-20",
-   "accidents": 0,
-   "owners": 2,
-   "clean_title": true,
-   "deal": "GREAT",
-   "image": "https://listings-prod.tcimg.net/listings/48120/06/78/5YJ3E1EA1MF907806/001_2026122108.jpg",
-   "search": "2021-2023 Tesla Model 3",
-   "juniper": null,
-   "kbb_fair": 22460,
-   "deal_by": "CarGurus",
-   "cg_value": 21884,
-   "sources": [
-    "truecar",
-    "kbb",
-    "cargurus"
-   ],
-   "also": [
-    {
-     "source": "kbb",
-     "url": "https://www.kbb.com/cars-for-sale/vehicle/799121990",
-     "price": 21499
-    },
-    {
-     "source": "cargurus",
-     "url": "https://www.cargurus.com/details/467371470",
-     "price": 21499
-    }
-   ],
-   "first_seen": "2026-12-21",
-   "last_seen": "2026-12-24",
-   "price_history": [
-    [
-     "2026-12-21",
-     21499
-    ]
-   ],
-   "price_change": 0,
-   "gone": false,
-   "flags": [
     "no-basic-warranty"
    ]
   },
@@ -1555,7 +1497,7 @@
     }
    ],
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-21",
@@ -1571,6 +1513,64 @@
     ]
    ],
    "price_change": -1499,
+   "gone": false,
+   "flags": [
+    "no-basic-warranty"
+   ]
+  },
+  {
+   "vin": "5YJ3E1EA1MF907806",
+   "source": "truecar",
+   "url": "https://www.truecar.com/used-cars-for-sale/listing/5YJ3E1EA1MF907806/",
+   "year": 2021,
+   "make": "Tesla",
+   "model": "Model 3",
+   "trim": "Standard Range Plus RWD",
+   "drive": "RWD",
+   "price": 21499,
+   "miles": 60576,
+   "color": "Pearl White Multi-Coat",
+   "dealer": "CarVision of Trooper",
+   "where": "Trooper, PA",
+   "state": "PA",
+   "distance": 70,
+   "listed": "2026-12-20",
+   "accidents": 0,
+   "owners": 2,
+   "clean_title": true,
+   "deal": "GREAT",
+   "image": "https://listings-prod.tcimg.net/listings/48120/06/78/5YJ3E1EA1MF907806/001_2026122108.jpg",
+   "search": "2021-2023 Tesla Model 3",
+   "juniper": null,
+   "kbb_fair": 22460,
+   "deal_by": "CarGurus",
+   "cg_value": 21884,
+   "sources": [
+    "truecar",
+    "kbb",
+    "cargurus"
+   ],
+   "also": [
+    {
+     "source": "kbb",
+     "url": "https://www.kbb.com/cars-for-sale/vehicle/799121990",
+     "price": 21499
+    },
+    {
+     "source": "cargurus",
+     "url": "https://www.cargurus.com/details/467371470",
+     "price": 21499
+    }
+   ],
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-25",
+   "price_history": [
+    [
+     "2026-12-21",
+     21499
+    ]
+   ],
+   "price_change": 0,
    "gone": false,
    "flags": [
     "no-basic-warranty"
@@ -1612,7 +1612,7 @@
     }
    ],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-20",
@@ -1679,7 +1679,7 @@
     }
    ],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-20",
@@ -1862,7 +1862,7 @@
     }
    ],
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-11",
@@ -1921,7 +1921,7 @@
     }
    ],
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-09",
@@ -1980,7 +1980,7 @@
     }
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-02",
@@ -2046,7 +2046,7 @@
     }
    ],
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-26",
@@ -2140,7 +2140,7 @@
     }
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-02",
@@ -2202,7 +2202,7 @@
     }
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-02",
@@ -2251,7 +2251,7 @@
    ],
    "also": [],
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-21",
@@ -2307,7 +2307,7 @@
     }
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-02",
@@ -2394,7 +2394,7 @@
    ],
    "also": [],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-20",
@@ -2453,7 +2453,7 @@
    ],
    "also": [],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-20",
@@ -2504,7 +2504,7 @@
    ],
    "also": [],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-20",
@@ -2565,7 +2565,7 @@
     }
    ],
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-09",
@@ -2758,7 +2758,7 @@
     }
    ],
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-23",
@@ -2802,7 +2802,7 @@
    ],
    "also": [],
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-21",
@@ -2843,7 +2843,7 @@
    ],
    "also": [],
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-26",
@@ -2884,7 +2884,7 @@
    ],
    "also": [],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-20",
@@ -3147,7 +3147,7 @@
     }
    ],
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-18",
@@ -3202,7 +3202,7 @@
     }
    ],
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-18",
@@ -3245,7 +3245,7 @@
    ],
    "also": [],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-20",
@@ -3369,7 +3369,7 @@
    ],
    "also": [],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-20",
@@ -3444,7 +3444,7 @@
    ],
    "also": [],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-20",
@@ -3510,7 +3510,7 @@
     }
    ],
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-18",
@@ -3568,7 +3568,7 @@
     }
    ],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-20",
@@ -3633,7 +3633,7 @@
     }
    ],
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-21",
@@ -3682,7 +3682,7 @@
     }
    ],
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-21",
@@ -3725,7 +3725,7 @@
    ],
    "also": [],
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-18",
@@ -3904,7 +3904,7 @@
     }
    ],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-20",
@@ -3973,7 +3973,7 @@
     }
    ],
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-11",
@@ -4014,7 +4014,7 @@
    ],
    "also": [],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-20",
@@ -4069,7 +4069,7 @@
     }
    ],
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-21",
@@ -4136,7 +4136,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-12",
@@ -4191,7 +4191,7 @@
    ],
    "also": [],
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-21",
@@ -4232,7 +4232,7 @@
    ],
    "also": [],
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-21",
@@ -4281,7 +4281,7 @@
     }
    ],
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-07",
@@ -4703,7 +4703,7 @@
     }
    ],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-24",
@@ -4761,7 +4761,7 @@
     }
    ],
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-22",
@@ -4812,7 +4812,7 @@
     }
    ],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-24",
@@ -4870,7 +4870,7 @@
     }
    ],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-20",
@@ -4932,7 +4932,7 @@
     }
    ],
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-18",
@@ -4973,7 +4973,7 @@
    ],
    "also": [],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-20",
@@ -5034,7 +5034,7 @@
     }
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-02",
@@ -5091,7 +5091,7 @@
     }
    ],
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-21",
@@ -5150,7 +5150,7 @@
     }
    ],
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-01",
@@ -5201,7 +5201,7 @@
     }
    ],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-20",
@@ -5254,7 +5254,7 @@
     }
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-04",
@@ -5337,7 +5337,7 @@
    ],
    "also": [],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-20",
@@ -5425,7 +5425,7 @@
     }
    ],
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-01",
@@ -5512,7 +5512,7 @@
     }
    ],
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-18",
@@ -5565,7 +5565,7 @@
     }
    ],
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-23",
@@ -5935,7 +5935,7 @@
     }
    ],
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-09",
@@ -5984,7 +5984,7 @@
    ],
    "also": [],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-20",
@@ -6042,7 +6042,7 @@
     }
    ],
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-09",
@@ -6098,11 +6098,11 @@
      "price": 24985
     }
    ],
-   "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
-     "2026-12-24",
+     "2026-12-25",
      24985
     ]
    ],
@@ -6155,7 +6155,7 @@
     }
    ],
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-07",
@@ -6221,7 +6221,7 @@
     }
    ],
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-02",
@@ -6273,11 +6273,11 @@
      "price": 24995
     }
    ],
-   "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
-     "2026-12-24",
+     "2026-12-25",
      24995
     ]
    ],
@@ -6316,23 +6316,17 @@
    "cg_value": 23548,
    "sources": [
     "truecar",
-    "cargurus",
-    "carmax"
+    "cargurus"
    ],
    "also": [
     {
      "source": "cargurus",
      "url": "https://www.cargurus.com/details/466438117",
      "price": 24998
-    },
-    {
-     "source": "carmax",
-     "url": "https://www.carmax.com/car/70374868",
-     "price": 24998
     }
    ],
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-11",
@@ -6390,7 +6384,7 @@
     }
    ],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-20",
@@ -6456,7 +6450,7 @@
     }
    ],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-20",
@@ -6551,7 +6545,7 @@
     }
    ],
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-23",
@@ -6600,7 +6594,7 @@
     }
    ],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-20",
@@ -6648,7 +6642,7 @@
    ],
    "also": [],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-20",
@@ -6712,7 +6706,7 @@
     }
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-29",
@@ -6778,7 +6772,7 @@
     }
    ],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-20",
@@ -6874,7 +6868,7 @@
     }
    ],
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-18",
@@ -6925,7 +6919,7 @@
     }
    ],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-20",
@@ -7000,7 +6994,7 @@
     }
    ],
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-01",
@@ -7053,7 +7047,7 @@
    ],
    "also": [],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-24",
@@ -7188,7 +7182,7 @@
     }
    ],
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-09",
@@ -7246,7 +7240,7 @@
     }
    ],
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-07",
@@ -7289,7 +7283,7 @@
    ],
    "also": [],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-20",
@@ -7346,7 +7340,7 @@
     }
    ],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-20",
@@ -7407,7 +7401,7 @@
     }
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-04",
@@ -7468,7 +7462,7 @@
     }
    ],
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-22",
@@ -7483,6 +7477,72 @@
    "gone": false,
    "flags": [
     "branded-title"
+   ]
+  },
+  {
+   "vin": "5YJ3E1EB3NF194157",
+   "source": "truecar",
+   "url": "https://www.truecar.com/used-cars-for-sale/listing/5YJ3E1EB3NF194157/",
+   "year": 2022,
+   "make": "Tesla",
+   "model": "Model 3",
+   "trim": "Long Range AWD",
+   "drive": "AWD",
+   "price": 25999,
+   "miles": 48410,
+   "color": "Gray",
+   "dealer": "CarVision of Trooper",
+   "where": "Trooper, PA",
+   "state": "PA",
+   "distance": 70,
+   "listed": "2026-11-20",
+   "accidents": 1,
+   "owners": 1,
+   "clean_title": false,
+   "deal": "HIGH",
+   "image": "https://listings-prod.tcimg.net/listings/48120/57/41/5YJ3E1EB3NF194157/001_2026112108.jpg",
+   "search": "2021-2023 Tesla Model 3",
+   "juniper": null,
+   "kbb_fair": 27350,
+   "deal_by": "CarGurus",
+   "sources": [
+    "truecar",
+    "kbb",
+    "cargurus"
+   ],
+   "also": [
+    {
+     "source": "kbb",
+     "url": "https://www.kbb.com/cars-for-sale/vehicle/796637060",
+     "price": 25999
+    },
+    {
+     "source": "cargurus",
+     "url": "https://www.cargurus.com/details/464698626",
+     "price": 25999
+    }
+   ],
+   "first_seen": "2026-11-20",
+   "last_seen": "2026-12-25",
+   "price_history": [
+    [
+     "2026-11-20",
+     27999
+    ],
+    [
+     "2026-12-02",
+     26999
+    ],
+    [
+     "2026-12-23",
+     25999
+    ]
+   ],
+   "price_change": -2000,
+   "gone": false,
+   "flags": [
+    "branded-title",
+    "accident"
    ]
   },
   {
@@ -7530,7 +7590,7 @@
     }
    ],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-20",
@@ -7547,72 +7607,6 @@
     "title-conflict",
     "accident",
     "no-basic-warranty"
-   ]
-  },
-  {
-   "vin": "5YJ3E1EB3NF194157",
-   "source": "truecar",
-   "url": "https://www.truecar.com/used-cars-for-sale/listing/5YJ3E1EB3NF194157/",
-   "year": 2022,
-   "make": "Tesla",
-   "model": "Model 3",
-   "trim": "Long Range AWD",
-   "drive": "AWD",
-   "price": 25999,
-   "miles": 48410,
-   "color": "Gray",
-   "dealer": "CarVision of Trooper",
-   "where": "Trooper, PA",
-   "state": "PA",
-   "distance": 70,
-   "listed": "2026-11-20",
-   "accidents": 1,
-   "owners": 1,
-   "clean_title": false,
-   "deal": "HIGH",
-   "image": "https://listings-prod.tcimg.net/listings/48120/57/41/5YJ3E1EB3NF194157/001_2026112108.jpg",
-   "search": "2021-2023 Tesla Model 3",
-   "juniper": null,
-   "kbb_fair": 27350,
-   "deal_by": "CarGurus",
-   "sources": [
-    "truecar",
-    "kbb",
-    "cargurus"
-   ],
-   "also": [
-    {
-     "source": "kbb",
-     "url": "https://www.kbb.com/cars-for-sale/vehicle/796637060",
-     "price": 25999
-    },
-    {
-     "source": "cargurus",
-     "url": "https://www.cargurus.com/details/464698626",
-     "price": 25999
-    }
-   ],
-   "first_seen": "2026-11-20",
-   "last_seen": "2026-12-24",
-   "price_history": [
-    [
-     "2026-11-20",
-     27999
-    ],
-    [
-     "2026-12-02",
-     26999
-    ],
-    [
-     "2026-12-23",
-     25999
-    ]
-   ],
-   "price_change": -2000,
-   "gone": false,
-   "flags": [
-    "branded-title",
-    "accident"
    ]
   },
   {
@@ -7659,7 +7653,7 @@
     }
    ],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-20",
@@ -7718,7 +7712,7 @@
     }
    ],
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-09",
@@ -7785,7 +7779,7 @@
     }
    ],
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-26",
@@ -7833,7 +7827,7 @@
    ],
    "also": [],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-20",
@@ -7849,67 +7843,6 @@
    "flags": [
     "no-basic-warranty"
    ]
-  },
-  {
-   "vin": "5YJ3E1EB1NF323772",
-   "source": "truecar",
-   "url": "https://www.truecar.com/used-cars-for-sale/listing/5YJ3E1EB1NF323772/",
-   "year": 2022,
-   "make": "Tesla",
-   "model": "Model 3",
-   "trim": "Long Range AWD",
-   "drive": "AWD",
-   "price": 26499,
-   "miles": 43339,
-   "color": "Solid Black",
-   "dealer": "DCH Freehold Toyota",
-   "where": "Freehold, NJ",
-   "state": "NJ",
-   "distance": 29,
-   "listed": "2026-12-10",
-   "accidents": 0,
-   "owners": 2,
-   "clean_title": true,
-   "deal": "FAIR",
-   "image": "https://listings-prod.tcimg.net/listings/3035/72/37/5YJ3E1EB1NF323772/001_2026121707.jpg",
-   "search": "2021-2023 Tesla Model 3",
-   "juniper": null,
-   "deal_by": "CarGurus",
-   "cg_value": 28057,
-   "sources": [
-    "truecar",
-    "cargurus"
-   ],
-   "also": [
-    {
-     "source": "cargurus",
-     "url": "https://www.cargurus.com/details/466431298",
-     "price": 26499
-    }
-   ],
-   "first_seen": "2026-12-11",
-   "last_seen": "2026-12-24",
-   "price_history": [
-    [
-     "2026-12-11",
-     27499
-    ],
-    [
-     "2026-12-21",
-     26961
-    ],
-    [
-     "2026-12-22",
-     26631
-    ],
-    [
-     "2026-12-24",
-     26499
-    ]
-   ],
-   "price_change": -1000,
-   "gone": false,
-   "flags": []
   },
   {
    "vin": "5YJ3E1EA2PF640499",
@@ -7956,7 +7889,7 @@
     }
    ],
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-21",
@@ -7976,6 +7909,67 @@
    "flags": [
     "title-conflict"
    ]
+  },
+  {
+   "vin": "5YJ3E1EB1NF323772",
+   "source": "truecar",
+   "url": "https://www.truecar.com/used-cars-for-sale/listing/5YJ3E1EB1NF323772/",
+   "year": 2022,
+   "make": "Tesla",
+   "model": "Model 3",
+   "trim": "Long Range AWD",
+   "drive": "AWD",
+   "price": 26499,
+   "miles": 43339,
+   "color": "Solid Black",
+   "dealer": "DCH Freehold Toyota",
+   "where": "Freehold, NJ",
+   "state": "NJ",
+   "distance": 29,
+   "listed": "2026-12-10",
+   "accidents": 0,
+   "owners": 2,
+   "clean_title": true,
+   "deal": "FAIR",
+   "image": "https://listings-prod.tcimg.net/listings/3035/72/37/5YJ3E1EB1NF323772/001_2026121707.jpg",
+   "search": "2021-2023 Tesla Model 3",
+   "juniper": null,
+   "deal_by": "CarGurus",
+   "cg_value": 28057,
+   "sources": [
+    "truecar",
+    "cargurus"
+   ],
+   "also": [
+    {
+     "source": "cargurus",
+     "url": "https://www.cargurus.com/details/466431298",
+     "price": 26499
+    }
+   ],
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-25",
+   "price_history": [
+    [
+     "2026-12-11",
+     27499
+    ],
+    [
+     "2026-12-21",
+     26961
+    ],
+    [
+     "2026-12-22",
+     26631
+    ],
+    [
+     "2026-12-24",
+     26499
+    ]
+   ],
+   "price_change": -1000,
+   "gone": false,
+   "flags": []
   },
   {
    "vin": "5YJ3E1EA4PF469450",
@@ -8021,7 +8015,7 @@
     }
    ],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-20",
@@ -8040,6 +8034,56 @@
    "gone": false,
    "flags": [
     "branded-title"
+   ]
+  },
+  {
+   "vin": "5YJ3E1EA5PF588382",
+   "source": "kbb",
+   "url": "https://www.kbb.com/cars-for-sale/vehicle/799471172",
+   "year": 2023,
+   "make": "Tesla",
+   "model": "Model 3",
+   "trim": "Standard Range",
+   "drive": "RWD",
+   "price": 26499,
+   "miles": 24609,
+   "color": "Pearl White Multi-coat",
+   "dealer": "CarVision of Trooper",
+   "where": "Norristown, PA",
+   "state": "PA",
+   "distance": 70,
+   "accidents": 1,
+   "owners": 1,
+   "clean_title": false,
+   "kbb_fair": null,
+   "image": "https://images.autotrader.com/hn/c/bc3d01c5ff8e423e94f87ce12080be59.jpg",
+   "search": "2021-2023 Tesla Model 3",
+   "juniper": null,
+   "deal_by": "CarGurus",
+   "sources": [
+    "kbb",
+    "cargurus"
+   ],
+   "also": [
+    {
+     "source": "cargurus",
+     "url": "https://www.cargurus.com/details/467762478",
+     "price": 26499
+    }
+   ],
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "price_history": [
+    [
+     "2026-12-25",
+     26499
+    ]
+   ],
+   "price_change": 0,
+   "gone": false,
+   "flags": [
+    "branded-title",
+    "accident"
    ]
   },
   {
@@ -8072,7 +8116,7 @@
    ],
    "also": [],
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-18",
@@ -8113,7 +8157,7 @@
    ],
    "also": [],
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-22",
@@ -8145,7 +8189,7 @@
    "accidents": 0,
    "owners": 2,
    "clean_title": true,
-   "kbb_fair": 24800,
+   "kbb_fair": 25060,
    "image": "https://images.autotrader.com/hn/c/bf1d3c6d0a8a4b558faaeed2d81ea226.jpg",
    "search": "2021-2023 Tesla Model 3",
    "juniper": null,
@@ -8171,7 +8215,7 @@
     }
    ],
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-18",
@@ -8218,7 +8262,7 @@
    ],
    "also": [],
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-26",
@@ -8230,6 +8274,85 @@
     ]
    ],
    "price_change": -117,
+   "gone": false,
+   "flags": [
+    "no-basic-warranty"
+   ]
+  },
+  {
+   "vin": "5YJ3E1EC0NF198644",
+   "source": "cargurus",
+   "url": "https://www.cargurus.com/details/465814064",
+   "year": 2022,
+   "make": "Tesla",
+   "model": "Model 3",
+   "trim": "Performance AWD",
+   "drive": "ALL_WHEEL_DRIVE",
+   "price": 26896,
+   "miles": 66536,
+   "color": "Gray",
+   "dealer": "CarTopia 46",
+   "where": "Elmwood Park, NJ",
+   "state": "NJ",
+   "distance": 16,
+   "accidents": 0,
+   "owners": 3,
+   "clean_title": true,
+   "deal": "GOOD",
+   "deal_by": "CarGurus",
+   "cg_value": 27697,
+   "image": "https://static.cargurus.com/images/forsale/2026/12/04/08/33/2022_tesla_model_3-pic-555520602323557291-1024x768.jpeg",
+   "search": "2021-2023 Tesla Model 3",
+   "juniper": null,
+   "listed": "2026-12-03",
+   "sources": [
+    "cargurus",
+    "truecar"
+   ],
+   "also": [
+    {
+     "source": "truecar",
+     "url": "https://www.truecar.com/used-cars-for-sale/listing/5YJ3E1EC0NF198644/",
+     "price": 28095
+    }
+   ],
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-25",
+   "price_history": [
+    [
+     "2026-12-04",
+     29396
+    ],
+    [
+     "2026-12-07",
+     28845
+    ],
+    [
+     "2026-12-07",
+     27846
+    ],
+    [
+     "2026-12-12",
+     27696
+    ],
+    [
+     "2026-12-15",
+     27496
+    ],
+    [
+     "2026-12-18",
+     27296
+    ],
+    [
+     "2026-12-21",
+     27096
+    ],
+    [
+     "2026-12-25",
+     26896
+    ]
+   ],
+   "price_change": -2500,
    "gone": false,
    "flags": [
     "no-basic-warranty"
@@ -8272,7 +8395,7 @@
     }
    ],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-04",
@@ -8317,7 +8440,7 @@
    ],
    "also": [],
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-23",
@@ -8368,7 +8491,7 @@
     }
    ],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-24",
@@ -8419,7 +8542,7 @@
     }
    ],
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-18",
@@ -8461,7 +8584,7 @@
    ],
    "also": [],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-20",
@@ -8471,81 +8594,6 @@
    "price_change": 0,
    "gone": false,
    "flags": []
-  },
-  {
-   "vin": "5YJ3E1EC0NF198644",
-   "source": "cargurus",
-   "url": "https://www.cargurus.com/details/465814064",
-   "year": 2022,
-   "make": "Tesla",
-   "model": "Model 3",
-   "trim": "Performance AWD",
-   "drive": "ALL_WHEEL_DRIVE",
-   "price": 27096,
-   "miles": 66536,
-   "color": "Gray",
-   "dealer": "CarTopia 46",
-   "where": "Elmwood Park, NJ",
-   "state": "NJ",
-   "distance": 16,
-   "accidents": 0,
-   "owners": 3,
-   "clean_title": true,
-   "deal": "GOOD",
-   "deal_by": "CarGurus",
-   "cg_value": 27697,
-   "image": "https://static.cargurus.com/images/forsale/2026/12/04/08/33/2022_tesla_model_3-pic-555520602323557291-1024x768.jpeg",
-   "search": "2021-2023 Tesla Model 3",
-   "juniper": null,
-   "listed": "2026-12-03",
-   "sources": [
-    "cargurus",
-    "truecar"
-   ],
-   "also": [
-    {
-     "source": "truecar",
-     "url": "https://www.truecar.com/used-cars-for-sale/listing/5YJ3E1EC0NF198644/",
-     "price": 28095
-    }
-   ],
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-24",
-   "price_history": [
-    [
-     "2026-12-04",
-     29396
-    ],
-    [
-     "2026-12-07",
-     28845
-    ],
-    [
-     "2026-12-07",
-     27846
-    ],
-    [
-     "2026-12-12",
-     27696
-    ],
-    [
-     "2026-12-15",
-     27496
-    ],
-    [
-     "2026-12-18",
-     27296
-    ],
-    [
-     "2026-12-21",
-     27096
-    ]
-   ],
-   "price_change": -2300,
-   "gone": false,
-   "flags": [
-    "no-basic-warranty"
-   ]
   },
   {
    "vin": "5YJ3E1EA5PF577981",
@@ -8575,7 +8623,7 @@
    ],
    "also": [],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-20",
@@ -8624,7 +8672,7 @@
     }
    ],
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-05",
@@ -8634,6 +8682,48 @@
    "price_change": 0,
    "gone": false,
    "flags": [
+    "no-basic-warranty"
+   ]
+  },
+  {
+   "vin": "5YJ3E1EB8MF013178",
+   "source": "kbb",
+   "url": "https://www.kbb.com/cars-for-sale/vehicle/799468618",
+   "year": 2021,
+   "make": "Tesla",
+   "model": "Model 3",
+   "trim": "Long Range",
+   "drive": "AWD4WD",
+   "price": 27494,
+   "miles": 54343,
+   "color": "Blue",
+   "dealer": "Prestige Toyota of Ramsey",
+   "where": "Ramsey, NJ",
+   "state": "NJ",
+   "distance": 27,
+   "accidents": 1,
+   "owners": 1,
+   "clean_title": true,
+   "kbb_fair": null,
+   "image": "https://images.autotrader.com/hn/c/9ee8d19aa7d34f0489ecfe7e1d8c953f.jpg",
+   "search": "2021-2023 Tesla Model 3",
+   "juniper": null,
+   "sources": [
+    "kbb"
+   ],
+   "also": [],
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "price_history": [
+    [
+     "2026-12-25",
+     27494
+    ]
+   ],
+   "price_change": 0,
+   "gone": false,
+   "flags": [
+    "accident",
     "no-basic-warranty"
    ]
   },
@@ -8666,11 +8756,11 @@
     "cargurus"
    ],
    "also": [],
-   "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
-     "2026-12-24",
+     "2026-12-25",
      27495
     ]
    ],
@@ -8722,7 +8812,7 @@
     }
    ],
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-05",
@@ -8758,16 +8848,26 @@
    "accidents": 1,
    "owners": null,
    "clean_title": true,
-   "kbb_fair": 28200,
+   "kbb_fair": 27910,
    "image": "https://images.autotrader.com/hn/c/ad97f53041f64da1982d8a07c51973d8.jpg",
    "search": "2021-2023 Tesla Model 3",
    "juniper": null,
+   "deal": "FAIR",
+   "deal_by": "CarGurus",
+   "cg_value": 27863,
    "sources": [
-    "kbb"
+    "kbb",
+    "cargurus"
    ],
-   "also": [],
+   "also": [
+    {
+     "source": "cargurus",
+     "url": "https://www.cargurus.com/details/467726455",
+     "price": 27561
+    }
+   ],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-24",
@@ -8818,7 +8918,7 @@
     }
    ],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-20",
@@ -8875,7 +8975,7 @@
     }
    ],
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-05",
@@ -8945,7 +9045,7 @@
     }
    ],
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-09",
@@ -9080,7 +9180,7 @@
     }
    ],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-20",
@@ -9125,7 +9225,7 @@
    ],
    "also": [],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-24",
@@ -9167,11 +9267,11 @@
     "cargurus"
    ],
    "also": [],
-   "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
-     "2026-12-24",
+     "2026-12-25",
      27998
     ]
    ],
@@ -9211,7 +9311,7 @@
    ],
    "also": [],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-20",
@@ -9252,7 +9352,7 @@
    ],
    "also": [],
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-23",
@@ -9295,7 +9395,7 @@
    ],
    "also": [],
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-18",
@@ -9340,7 +9440,7 @@
    ],
    "also": [],
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-26",
@@ -9389,7 +9489,7 @@
     }
    ],
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-11",
@@ -9429,11 +9529,11 @@
     "cargurus"
    ],
    "also": [],
-   "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
-     "2026-12-24",
+     "2026-12-25",
      28500
     ]
    ],
@@ -9597,11 +9697,11 @@
     "cargurus"
    ],
    "also": [],
-   "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
-     "2026-12-24",
+     "2026-12-25",
      28700
     ]
    ],
@@ -9654,7 +9754,7 @@
     }
    ],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-20",
@@ -9713,7 +9813,7 @@
     }
    ],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-20",
@@ -9767,11 +9867,11 @@
     "kbb"
    ],
    "also": [],
-   "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
-     "2026-12-24",
+     "2026-12-25",
      28900
     ]
    ],
@@ -9820,7 +9920,7 @@
     }
    ],
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-18",
@@ -9910,7 +10010,7 @@
     }
    ],
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-23",
@@ -9920,63 +10020,6 @@
    "price_change": 0,
    "gone": false,
    "flags": []
-  },
-  {
-   "vin": "5YJ3E1EA9PF422737",
-   "source": "truecar",
-   "url": "https://www.truecar.com/used-cars-for-sale/listing/5YJ3E1EA9PF422737/",
-   "year": 2023,
-   "make": "Tesla",
-   "model": "Model 3",
-   "trim": "RWD",
-   "drive": "RWD",
-   "price": 28998,
-   "miles": 41185,
-   "color": "Gray",
-   "dealer": "CarMax Mays Landing",
-   "where": "Mays Landing, NJ",
-   "state": "NJ",
-   "distance": 88,
-   "listed": "2026-12-12",
-   "accidents": 1,
-   "owners": 2,
-   "clean_title": true,
-   "deal": "FAIR",
-   "image": "https://listings-prod.tcimg.net/listings/512611/37/27/5YJ3E1EA9PF422737/001_2026121808.jpg",
-   "search": "2021-2023 Tesla Model 3",
-   "juniper": null,
-   "deal_by": "CarGurus",
-   "cg_value": 28488,
-   "sources": [
-    "truecar",
-    "cargurus",
-    "carmax"
-   ],
-   "also": [
-    {
-     "source": "cargurus",
-     "url": "https://www.cargurus.com/details/464128625",
-     "price": 28998
-    },
-    {
-     "source": "carmax",
-     "url": "https://www.carmax.com/car/70345149",
-     "price": 28998
-    }
-   ],
-   "first_seen": "2026-11-20",
-   "last_seen": "2026-12-24",
-   "price_history": [
-    [
-     "2026-11-20",
-     28998
-    ]
-   ],
-   "price_change": 0,
-   "gone": false,
-   "flags": [
-    "accident"
-   ]
   },
   {
    "vin": "5YJ3E1EA7PF609006",
@@ -10022,7 +10065,7 @@
     }
    ],
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-11",
@@ -10079,7 +10122,7 @@
     }
    ],
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-22",
@@ -10091,6 +10134,55 @@
    "flags": [
     "accident"
    ]
+  },
+  {
+   "vin": "5YJ3E1EA7PF458586",
+   "source": "truecar",
+   "url": "https://www.truecar.com/used-cars-for-sale/listing/5YJ3E1EA7PF458586/",
+   "year": 2023,
+   "make": "Tesla",
+   "model": "Model 3",
+   "trim": "RWD",
+   "drive": "RWD",
+   "price": 28998,
+   "miles": 40769,
+   "color": "Pearl White Multi-Coat",
+   "dealer": "CarMax White Marsh",
+   "where": "White Marsh, MD",
+   "state": "MD",
+   "distance": 147,
+   "listed": "2026-12-22",
+   "accidents": 0,
+   "owners": 2,
+   "clean_title": true,
+   "deal": "FAIR",
+   "image": "https://listings-prod.tcimg.net/listings/5627/86/85/5YJ3E1EA7PF458586/001_2026122309.jpg",
+   "search": "2021-2023 Tesla Model 3",
+   "juniper": null,
+   "deal_by": "CarGurus",
+   "cg_value": 28311,
+   "sources": [
+    "truecar",
+    "cargurus"
+   ],
+   "also": [
+    {
+     "source": "cargurus",
+     "url": "https://www.cargurus.com/details/467474293",
+     "price": 28998
+    }
+   ],
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-25",
+   "price_history": [
+    [
+     "2026-12-22",
+     28998
+    ]
+   ],
+   "price_change": 0,
+   "gone": false,
+   "flags": []
   },
   {
    "vin": "5YJ3E1EAXPF572016",
@@ -10136,7 +10228,7 @@
     }
    ],
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-18",
@@ -10148,53 +10240,46 @@
    "flags": []
   },
   {
-   "vin": "5YJ3E1EA7PF458586",
-   "source": "truecar",
-   "url": "https://www.truecar.com/used-cars-for-sale/listing/5YJ3E1EA7PF458586/",
+   "vin": "5YJ3E1EA9PF422737",
+   "source": "cargurus",
+   "url": "https://www.cargurus.com/details/464128625",
    "year": 2023,
    "make": "Tesla",
    "model": "Model 3",
    "trim": "RWD",
-   "drive": "RWD",
+   "drive": "REAR_WHEEL_DRIVE",
    "price": 28998,
-   "miles": 40769,
-   "color": "Pearl White Multi-Coat",
-   "dealer": "CarMax White Marsh",
-   "where": "White Marsh, MD",
-   "state": "MD",
-   "distance": 147,
-   "listed": "2026-12-22",
-   "accidents": 0,
-   "owners": 2,
-   "clean_title": true,
+   "miles": 41185,
+   "color": "Gray",
+   "dealer": "CarMax Mays Landing",
+   "where": "Mays Landing, NJ",
+   "state": "NJ",
+   "distance": 88,
+   "accidents": null,
+   "owners": null,
+   "clean_title": null,
    "deal": "FAIR",
-   "image": "https://listings-prod.tcimg.net/listings/5627/86/85/5YJ3E1EA7PF458586/001_2026122309.jpg",
+   "deal_by": "CarGurus",
+   "cg_value": 28488,
+   "image": "https://static.cargurus.com/images/forsale/2026/12/16/06/42/2023_tesla_model_3-pic-1352855635961373833-1024x768.jpeg",
    "search": "2021-2023 Tesla Model 3",
    "juniper": null,
-   "deal_by": "CarGurus",
-   "cg_value": 28311,
    "sources": [
-    "truecar",
     "cargurus",
     "carmax"
    ],
    "also": [
     {
-     "source": "cargurus",
-     "url": "https://www.cargurus.com/details/467474293",
-     "price": 28998
-    },
-    {
      "source": "carmax",
-     "url": "https://www.carmax.com/car/28891987",
+     "url": "https://www.carmax.com/car/70345149",
      "price": 28998
     }
    ],
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-24",
+   "first_seen": "2026-11-20",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
-     "2026-12-22",
+     "2026-11-20",
      28998
     ]
    ],
@@ -10231,11 +10316,11 @@
     "cargurus"
    ],
    "also": [],
-   "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
-     "2026-12-24",
+     "2026-12-25",
      28999
     ]
    ],
@@ -10272,11 +10357,11 @@
     "cargurus"
    ],
    "also": [],
-   "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
-     "2026-12-24",
+     "2026-12-25",
      28999
     ]
    ],
@@ -10322,7 +10407,7 @@
     }
    ],
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-23",
@@ -10363,7 +10448,7 @@
    ],
    "also": [],
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-26",
@@ -10416,7 +10501,7 @@
    ],
    "also": [],
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-12",
@@ -10465,7 +10550,7 @@
     }
    ],
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-14",
@@ -10504,7 +10589,7 @@
    ],
    "also": [],
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-14",
@@ -10551,7 +10636,7 @@
    ],
    "also": [],
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-23",
@@ -10674,7 +10759,7 @@
    ],
    "also": [],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-20",
@@ -10715,7 +10800,7 @@
    ],
    "also": [],
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-18",
@@ -10756,7 +10841,7 @@
    ],
    "also": [],
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-23",
@@ -10797,7 +10882,7 @@
    ],
    "also": [],
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-09",
@@ -10943,7 +11028,7 @@
     }
    ],
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-09",
@@ -11010,7 +11095,7 @@
     }
    ],
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-23",
@@ -11106,7 +11191,7 @@
    ],
    "also": [],
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-04",
@@ -11206,7 +11291,7 @@
     }
    ],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-20",
@@ -11526,7 +11611,7 @@
     }
    ],
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-09",
@@ -11584,7 +11669,7 @@
     }
    ],
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-22",
@@ -11641,7 +11726,7 @@
     }
    ],
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-21",
@@ -11699,7 +11784,7 @@
     }
    ],
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-18",
@@ -11756,7 +11841,7 @@
     }
    ],
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-22",
@@ -11799,7 +11884,7 @@
    ],
    "also": [],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-20",
@@ -11862,7 +11947,7 @@
     }
    ],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-20",
@@ -11919,7 +12004,7 @@
     }
    ],
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-18",
@@ -11958,7 +12043,7 @@
    ],
    "also": [],
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-18",
@@ -12007,7 +12092,7 @@
     }
    ],
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-29",
@@ -12056,7 +12141,7 @@
    ],
    "also": [],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-20",
@@ -12235,7 +12320,7 @@
     }
    ],
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-05",
@@ -12294,7 +12379,7 @@
     }
    ],
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-11",
@@ -12343,7 +12428,7 @@
     }
    ],
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-18",
@@ -12399,7 +12484,7 @@
     }
    ],
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-23",
@@ -12489,7 +12574,7 @@
     }
    ],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-20",
@@ -12546,7 +12631,7 @@
    ],
    "also": [],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-24",
@@ -12586,11 +12671,11 @@
     "cargurus"
    ],
    "also": [],
-   "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
-     "2026-12-24",
+     "2026-12-25",
      35990
     ]
    ],
@@ -12759,7 +12844,7 @@
     }
    ],
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-23",
@@ -12769,6 +12854,67 @@
    "price_change": 0,
    "gone": false,
    "flags": []
+  },
+  {
+   "vin": "5YJ3E1EB9RF791965",
+   "source": "kbb",
+   "url": "https://www.kbb.com/cars-for-sale/vehicle/796555386",
+   "year": 2024,
+   "make": "Tesla",
+   "model": "Model 3",
+   "trim": "Long Range",
+   "drive": "AWD4WD",
+   "price": 35999,
+   "miles": 14207,
+   "color": "Blue",
+   "dealer": "CarVision of Trooper",
+   "where": "Norristown, PA",
+   "state": "PA",
+   "distance": 70,
+   "accidents": 0,
+   "owners": 1,
+   "clean_title": false,
+   "kbb_fair": 40480,
+   "image": "https://images.autotrader.com/hn/c/532473f85f9b4f879fab7579bab03bb0.jpg",
+   "search": "2024-2026 Tesla Model 3",
+   "juniper": null,
+   "deal_by": "CarGurus",
+   "listed": "2026-11-19",
+   "deal": "HIGH",
+   "sources": [
+    "kbb",
+    "cargurus",
+    "truecar"
+   ],
+   "also": [
+    {
+     "source": "cargurus",
+     "url": "https://www.cargurus.com/details/464627341",
+     "price": 35999
+    },
+    {
+     "source": "truecar",
+     "url": "https://www.truecar.com/used-cars-for-sale/listing/5YJ3E1EB9RF791965/",
+     "price": 36999
+    }
+   ],
+   "first_seen": "2026-11-19",
+   "last_seen": "2026-12-25",
+   "price_history": [
+    [
+     "2026-11-19",
+     36999
+    ],
+    [
+     "2026-12-25",
+     35999
+    ]
+   ],
+   "price_change": -1000,
+   "gone": false,
+   "flags": [
+    "branded-title"
+   ]
   },
   {
    "vin": "5YJ3E1EA3SF973478",
@@ -12790,7 +12936,7 @@
    "owners": 1,
    "clean_title": true,
    "kbb_fair": 36800,
-   "image": "https://images.autotrader.com/hn/c/d3f14cf5d3794d00897e51266928bff8.jpg",
+   "image": "https://images.autotrader.com/hn/c/4504046762834b21b9808f607a6f30a5.jpg",
    "search": "2024-2026 Tesla Model 3",
    "juniper": null,
    "sources": [
@@ -12798,7 +12944,7 @@
    ],
    "also": [],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-24",
@@ -12854,7 +13000,7 @@
     }
    ],
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-09",
@@ -12907,7 +13053,7 @@
     }
    ],
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-09",
@@ -13042,7 +13188,7 @@
    ],
    "also": [],
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-23",
@@ -13097,7 +13243,7 @@
     }
    ],
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-21",
@@ -13393,7 +13539,7 @@
     }
    ],
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-23",
@@ -13405,53 +13551,45 @@
    "flags": []
   },
   {
-   "vin": "5YJ3E1EB9RF791965",
-   "source": "truecar",
-   "url": "https://www.truecar.com/used-cars-for-sale/listing/5YJ3E1EB9RF791965/",
-   "year": 2024,
+   "vin": "5YJ3E1EA9SF971427",
+   "source": "kbb",
+   "url": "https://www.kbb.com/cars-for-sale/vehicle/799471369",
+   "year": 2025,
    "make": "Tesla",
    "model": "Model 3",
-   "trim": "Long Range AWD",
-   "drive": "AWD",
+   "trim": "Long Range",
+   "drive": "RWD",
    "price": 36999,
-   "miles": 14207,
-   "color": "Deep Blue Metallic",
-   "dealer": "CarVision of Trooper",
-   "where": "Trooper, PA",
-   "state": "PA",
-   "distance": 70,
-   "listed": "2026-11-19",
-   "accidents": 0,
+   "miles": 19863,
+   "color": "Gray",
+   "dealer": "CarVision of Maple Shade",
+   "where": "Maple Shade, NJ",
+   "state": "NJ",
+   "distance": 64,
+   "accidents": null,
    "owners": 1,
    "clean_title": false,
-   "deal": "HIGH",
-   "image": "https://listings-prod.tcimg.net/listings/48120/65/19/5YJ3E1EB9RF791965/001_2026111904.jpg",
+   "kbb_fair": null,
+   "image": "https://images.autotrader.com/hn/c/ad94d991873a4ea48c4d935996189ec0.jpg",
    "search": "2024-2026 Tesla Model 3",
    "juniper": null,
-   "kbb_fair": 40480,
    "deal_by": "CarGurus",
    "sources": [
-    "truecar",
     "kbb",
     "cargurus"
    ],
    "also": [
     {
-     "source": "kbb",
-     "url": "https://www.kbb.com/cars-for-sale/vehicle/796555386",
-     "price": 36999
-    },
-    {
      "source": "cargurus",
-     "url": "https://www.cargurus.com/details/464627341",
+     "url": "https://www.cargurus.com/details/467763174",
      "price": 36999
     }
    ],
-   "first_seen": "2026-11-19",
-   "last_seen": "2026-12-24",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
-     "2026-11-19",
+     "2026-12-25",
      36999
     ]
    ],
@@ -13491,7 +13629,7 @@
    ],
    "also": [],
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-22",
@@ -13546,7 +13684,7 @@
     }
    ],
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-23",
@@ -13589,7 +13727,7 @@
    ],
    "also": [],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-20",
@@ -13859,7 +13997,7 @@
     }
    ],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-20",
@@ -13976,7 +14114,7 @@
     }
    ],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-20",
@@ -14789,7 +14927,7 @@
     }
    ],
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-22",
@@ -14838,7 +14976,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-12",
@@ -14894,7 +15032,7 @@
     }
    ],
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-09",
@@ -15003,7 +15141,7 @@
    ],
    "also": [],
    "first_seen": "2026-12-07",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-07",
@@ -15052,7 +15190,7 @@
     }
    ],
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-26",
@@ -15243,7 +15381,7 @@
    ],
    "also": [],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-24",
@@ -15294,7 +15432,7 @@
     }
    ],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-20",
@@ -15359,7 +15497,7 @@
     }
    ],
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-30",
@@ -15457,7 +15595,7 @@
    ],
    "also": [],
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-18",
@@ -15496,7 +15634,7 @@
    ],
    "also": [],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-20",
@@ -15592,7 +15730,7 @@
     }
    ],
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-15",
@@ -15649,7 +15787,7 @@
     }
    ],
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-11",
@@ -15704,11 +15842,50 @@
     }
    ],
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-09",
      39998
+    ]
+   ],
+   "price_change": 0,
+   "gone": false,
+   "flags": []
+  },
+  {
+   "vin": "5YJ3E1EA9SF011153",
+   "source": "kbb",
+   "url": "https://www.kbb.com/cars-for-sale/vehicle/799471380",
+   "year": 2025,
+   "make": "Tesla",
+   "model": "Model 3",
+   "trim": "Long Range",
+   "drive": "RWD",
+   "price": 40465,
+   "miles": 12600,
+   "color": "Gray",
+   "dealer": "Private seller",
+   "where": "New Haven, CT",
+   "state": "CT",
+   "distance": 84,
+   "accidents": 0,
+   "owners": 1,
+   "clean_title": true,
+   "kbb_fair": null,
+   "image": null,
+   "search": "2024-2026 Tesla Model 3",
+   "juniper": null,
+   "sources": [
+    "kbb"
+   ],
+   "also": [],
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "price_history": [
+    [
+     "2026-12-25",
+     40465
     ]
    ],
    "price_change": 0,
@@ -15753,7 +15930,7 @@
     }
    ],
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-23",
@@ -15802,7 +15979,7 @@
     }
    ],
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-22",
@@ -15864,7 +16041,7 @@
     }
    ],
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-09",
@@ -15924,11 +16101,50 @@
     }
    ],
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-18",
      40800
+    ]
+   ],
+   "price_change": 0,
+   "gone": false,
+   "flags": []
+  },
+  {
+   "vin": "7SAYGDEE1TA639388",
+   "source": "kbb",
+   "url": "https://www.kbb.com/cars-for-sale/vehicle/799468967",
+   "year": 2026,
+   "make": "Tesla",
+   "model": "Model Y",
+   "trim": "Long Range",
+   "drive": "AWD4WD",
+   "price": 40900,
+   "miles": 7000,
+   "color": "White",
+   "dealer": "Imports Unlimited",
+   "where": "Wallingford, CT",
+   "state": "CT",
+   "distance": 92,
+   "accidents": 0,
+   "owners": null,
+   "clean_title": true,
+   "kbb_fair": null,
+   "image": null,
+   "search": "Tesla Model Y Juniper",
+   "juniper": "yes",
+   "sources": [
+    "kbb"
+   ],
+   "also": [],
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "price_history": [
+    [
+     "2026-12-25",
+     40900
     ]
    ],
    "price_change": 0,
@@ -15980,7 +16196,7 @@
     }
    ],
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-09",
@@ -15992,6 +16208,62 @@
     ]
    ],
    "price_change": -500,
+   "gone": false,
+   "flags": []
+  },
+  {
+   "vin": "5YJ3E1EA5SF988239",
+   "source": "kbb",
+   "url": "https://www.kbb.com/cars-for-sale/vehicle/799416876",
+   "year": 2025,
+   "make": "Tesla",
+   "model": "Model 3",
+   "trim": "Long Range",
+   "drive": "RWD",
+   "price": 41500,
+   "miles": 9651,
+   "color": "Gray",
+   "dealer": "Space Auto Group LLC",
+   "where": "East Brunswick, NJ",
+   "state": "NJ",
+   "distance": 17,
+   "accidents": 0,
+   "owners": 1,
+   "clean_title": true,
+   "kbb_fair": 37950,
+   "image": "https://images.autotrader.com/hn/c/83e7bd2b16f24ca9b168c19125159a92.jpg",
+   "search": "2024-2026 Tesla Model 3",
+   "juniper": null,
+   "deal": "HIGH",
+   "deal_by": "CarGurus",
+   "cg_value": 40026,
+   "listed": "2026-12-25",
+   "sources": [
+    "kbb",
+    "cargurus",
+    "truecar"
+   ],
+   "also": [
+    {
+     "source": "cargurus",
+     "url": "https://www.cargurus.com/details/467676440",
+     "price": 41500
+    },
+    {
+     "source": "truecar",
+     "url": "https://www.truecar.com/used-cars-for-sale/listing/5YJ3E1EA5SF988239/",
+     "price": 42299
+    }
+   ],
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "price_history": [
+    [
+     "2026-12-25",
+     41500
+    ]
+   ],
+   "price_change": 0,
    "gone": false,
    "flags": []
   },
@@ -16033,7 +16305,7 @@
     }
    ],
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-18",
@@ -16074,7 +16346,7 @@
    ],
    "also": [],
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-18",
@@ -16114,11 +16386,11 @@
     "cargurus"
    ],
    "also": [],
-   "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
-     "2026-12-24",
+     "2026-12-25",
      41900
     ]
    ],
@@ -16171,7 +16443,7 @@
     }
    ],
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-11",
@@ -16236,7 +16508,7 @@
     }
    ],
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-05",
@@ -16287,7 +16559,7 @@
     }
    ],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-20",
@@ -16341,11 +16613,11 @@
      "price": 41999
     }
    ],
-   "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
-     "2026-12-24",
+     "2026-12-25",
      41999
     ]
    ],
@@ -16383,7 +16655,7 @@
    ],
    "also": [],
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-22",
@@ -16439,7 +16711,7 @@
     }
    ],
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-18",
@@ -16506,7 +16778,7 @@
     }
    ],
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-19",
@@ -16587,7 +16859,7 @@
     }
    ],
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-30",
@@ -16633,52 +16905,11 @@
    ],
    "also": [],
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-22",
      43161
-    ]
-   ],
-   "price_change": 0,
-   "gone": false,
-   "flags": []
-  },
-  {
-   "vin": "5YJ3E1ET7RF786563",
-   "source": "cargurus",
-   "url": "https://www.cargurus.com/details/467080561",
-   "year": 2024,
-   "make": "Tesla",
-   "model": "Model 3",
-   "trim": "Performance AWD",
-   "drive": "ALL_WHEEL_DRIVE",
-   "price": 43195,
-   "miles": 37983,
-   "color": "Gray (Stealth Grey Metallic)",
-   "dealer": "Automotive Avenues",
-   "where": "Wall Township, NJ",
-   "state": "NJ",
-   "distance": 33,
-   "accidents": null,
-   "owners": null,
-   "clean_title": null,
-   "deal": "FAIR",
-   "deal_by": "CarGurus",
-   "cg_value": 43343,
-   "image": "https://static.cargurus.com/images/forsale/2026/12/24/14/44/2024_tesla_model_3-pic-6318048086931234454-1024x768.jpeg",
-   "search": "2024-2026 Tesla Model 3",
-   "juniper": null,
-   "sources": [
-    "cargurus"
-   ],
-   "also": [],
-   "first_seen": "2026-12-18",
-   "last_seen": "2026-12-24",
-   "price_history": [
-    [
-     "2026-12-18",
-     43195
     ]
    ],
    "price_change": 0,
@@ -16730,7 +16961,7 @@
     }
    ],
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-24",
@@ -16792,7 +17023,7 @@
     }
    ],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-20",
@@ -16857,7 +17088,7 @@
    ],
    "also": [],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-20",
@@ -16918,7 +17149,7 @@
     }
    ],
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-12",
@@ -16973,7 +17204,7 @@
     }
    ],
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-05",
@@ -17032,7 +17263,7 @@
     }
    ],
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-18",
@@ -17112,7 +17343,7 @@
    ],
    "also": [],
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-09",
@@ -17153,7 +17384,7 @@
    ],
    "also": [],
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-11",
@@ -17206,7 +17437,7 @@
    ],
    "also": [],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-24",
@@ -17261,7 +17492,7 @@
     }
    ],
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-22",
@@ -17379,7 +17610,7 @@
     }
    ],
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-11",
@@ -17439,7 +17670,7 @@
     }
    ],
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-15",
@@ -17460,50 +17691,49 @@
   },
   {
    "vin": "5YJ3E1ET6RF871331",
-   "source": "cargurus",
-   "url": "https://www.cargurus.com/details/464041826",
+   "source": "kbb",
+   "url": "https://www.kbb.com/cars-for-sale/vehicle/796027376",
    "year": 2024,
    "make": "Tesla",
    "model": "Model 3",
-   "trim": "Performance AWD",
-   "drive": "ALL_WHEEL_DRIVE",
+   "trim": "Performance",
+   "drive": "AWD4WD",
    "price": 47000,
    "miles": 8858,
    "color": "Gray",
-   "dealer": "Space Auto Group",
+   "dealer": "Space Auto Group LLC",
    "where": "East Brunswick, NJ",
    "state": "NJ",
    "distance": 17,
    "accidents": 1,
    "owners": 2,
    "clean_title": true,
-   "deal": "HIGH",
-   "deal_by": "CarGurus",
-   "cg_value": null,
-   "image": "https://static.cargurus.com/images/forsale/2026/11/11/18/50/2024_tesla_model_3-pic-3051274880571025851-1024x768.jpeg",
+   "kbb_fair": 46740,
+   "image": "https://images.autotrader.com/hn/c/dd46abb3203b498eae6f2311e83044a0.jpg",
    "search": "2024-2026 Tesla Model 3",
    "juniper": null,
-   "kbb_fair": 46740,
+   "deal_by": "CarGurus",
    "listed": "2026-11-12",
+   "deal": "FAIR",
    "sources": [
-    "cargurus",
     "kbb",
+    "cargurus",
     "truecar"
    ],
    "also": [
     {
-     "source": "kbb",
-     "url": "https://www.kbb.com/cars-for-sale/vehicle/796027376",
-     "price": 47800
+     "source": "cargurus",
+     "url": "https://www.cargurus.com/details/464041826",
+     "price": 47000
     },
     {
      "source": "truecar",
      "url": "https://www.truecar.com/used-cars-for-sale/listing/5YJ3E1ET6RF871331/",
-     "price": 48599
+     "price": 47799
     }
    ],
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-18",
@@ -17543,7 +17773,7 @@
    "accidents": 1,
    "owners": 1,
    "clean_title": true,
-   "kbb_fair": null,
+   "kbb_fair": 52810,
    "image": "https://images.autotrader.com/hn/c/1cdd652cd7244dfabbbeb6213646d721.jpg",
    "search": "2024-2026 Tesla Model 3",
    "juniper": null,
@@ -17568,7 +17798,7 @@
     }
    ],
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-24",
@@ -17609,7 +17839,7 @@
    ],
    "also": [],
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-11",
@@ -17666,7 +17896,7 @@
     }
    ],
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-22",
@@ -17717,7 +17947,7 @@
     }
    ],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-20",
@@ -17774,7 +18004,7 @@
     }
    ],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-20",
@@ -17831,7 +18061,7 @@
     }
    ],
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-11-20",
@@ -17870,7 +18100,7 @@
    ],
    "also": [],
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_history": [
     [
      "2026-12-23",
@@ -21173,6 +21403,47 @@
     ]
    ],
    "price_change": 998,
+   "gone": true,
+   "flags": []
+  },
+  {
+   "vin": "5YJ3E1ET7RF786563",
+   "source": "cargurus",
+   "url": "https://www.cargurus.com/details/467080561",
+   "year": 2024,
+   "make": "Tesla",
+   "model": "Model 3",
+   "trim": "Performance AWD",
+   "drive": "ALL_WHEEL_DRIVE",
+   "price": 43195,
+   "miles": 37983,
+   "color": "Gray (Stealth Grey Metallic)",
+   "dealer": "Automotive Avenues",
+   "where": "Wall Township, NJ",
+   "state": "NJ",
+   "distance": 33,
+   "accidents": null,
+   "owners": null,
+   "clean_title": null,
+   "deal": "FAIR",
+   "deal_by": "CarGurus",
+   "cg_value": 43343,
+   "image": "https://static.cargurus.com/images/forsale/2026/12/24/14/44/2024_tesla_model_3-pic-6318048086931234454-1024x768.jpeg",
+   "search": "2024-2026 Tesla Model 3",
+   "juniper": null,
+   "sources": [
+    "cargurus"
+   ],
+   "also": [],
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-24",
+   "price_history": [
+    [
+     "2026-12-18",
+     43195
+    ]
+   ],
+   "price_change": 0,
    "gone": true,
    "flags": []
   },
